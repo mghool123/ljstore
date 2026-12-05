@@ -1,0 +1,13 @@
+{
+  "country": "sa",
+  "compare_country": "us",
+  "ntfy_topic": "ljstore-radar-3fb2121f27",
+  "charts": ["top-free", "top-paid"],
+  "chart_size": 100,
+  "jump_top": 25,
+  "missing_days_to_alert": 2,
+  "seed_app_ids": [
+    "310633997", "389801252", "447188370", "835599320", "544007664",
+    "686449807", "324684580", "363590051", "284882215"
+  ]
+}
