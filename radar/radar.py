@@ -58,7 +58,7 @@ def lookup(ids, country):
 
 def notify(title, message, tags="iphone", click=None):
     topic = os.environ.get("NTFY_TOPIC") or CONFIG["ntfy_topic"]
-    body = {"topic": topic, "title": title, "message": message, "tags": tags.split(",")}
+    body = {"topic": topic, "title": title, "message": message}  # الإيموجي موجود بالعنوان
     if click:
         body["click"] = click
     req = urllib.request.Request("https://ntfy.sh", data=json.dumps(body).encode("utf-8"),
