@@ -53,7 +53,7 @@
    "name": "muvi Cinemas",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 7,
+   "best_rank": 6,
    "url": "https://apps.apple.com/sa/app/muvi-cinemas/id1482746718"
   },
   "1484296272": {
@@ -74,7 +74,7 @@
    "name": "Masi - Trains & More",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 11,
+   "best_rank": 10,
    "url": "https://apps.apple.com/sa/app/masi-trains-more/id6809328945"
   },
   "1048518592": {
@@ -179,7 +179,7 @@
    "name": "Absher | أبشر",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 19,
+   "best_rank": 18,
    "url": "https://apps.apple.com/sa/app/absher-%D8%A3%D8%A8%D8%B4%D8%B1/id1004966456"
   },
   "6477774492": {
@@ -270,7 +270,7 @@
    "name": "نمبر بوك السعودية",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 29,
+   "best_rank": 27,
    "url": "https://apps.apple.com/sa/app/%D9%86%D9%85%D8%A8%D8%B1-%D8%A8%D9%88%D9%83-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/id6448463619"
   },
   "422689480": {
@@ -347,7 +347,7 @@
    "name": "Tawakkalna",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 33,
+   "best_rank": 32,
    "url": "https://apps.apple.com/sa/app/tawakkalna/id1613539452"
   },
   "535886823": {
@@ -368,7 +368,7 @@
    "name": "VOX Cinemas App",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 53,
+   "best_rank": 47,
    "url": "https://apps.apple.com/sa/app/vox-cinemas-app/id669495038"
   },
   "1528970623": {
@@ -389,7 +389,7 @@
    "name": "محلي | Mahally",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 56,
+   "best_rank": 35,
    "url": "https://apps.apple.com/sa/app/%D9%85%D8%AD%D9%84%D9%8A-mahally/id6443902847"
   },
   "6827984338": {
@@ -403,7 +403,7 @@
    "name": "سبل أون لاين | SPL Online",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 52,
+   "best_rank": 40,
    "url": "https://apps.apple.com/sa/app/%D8%B3%D8%A8%D9%84-%D8%A3%D9%88%D9%86-%D9%84%D8%A7%D9%8A%D9%86-spl-online/id494312967"
   },
   "1010631459": {
@@ -445,7 +445,7 @@
    "name": "Uber: Rides, eats, and more",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 63,
+   "best_rank": 62,
    "url": "https://apps.apple.com/sa/app/uber-rides-eats-and-more/id368677368"
   },
   "1545109647": {
@@ -494,7 +494,7 @@
    "name": "صحتي | Sehhaty",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 34,
+   "best_rank": 29,
    "url": "https://apps.apple.com/sa/app/%D8%B5%D8%AD%D8%AA%D9%8A-sehhaty/id1459266578"
   },
   "1636235979": {
@@ -522,7 +522,7 @@
    "name": "Shots: Photo & Video Generator",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 74,
+   "best_rank": 67,
    "url": "https://apps.apple.com/sa/app/shots-photo-video-generator/id6745820631"
   },
   "429047995": {
@@ -578,7 +578,7 @@
    "name": "Najiz | ناجز",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 50,
+   "best_rank": 28,
    "url": "https://apps.apple.com/sa/app/najiz-%D9%86%D8%A7%D8%AC%D8%B2/id1524792474"
   },
   "375539359": {
@@ -613,14 +613,14 @@
    "name": "Alinma App - تطبيق الإنماء",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 79,
+   "best_rank": 78,
    "url": "https://apps.apple.com/sa/app/alinma-app-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D9%85%D8%A7%D8%A1/id1668637683"
   },
   "1527206418": {
    "name": "My RedBox",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 89,
+   "best_rank": 76,
    "url": "https://apps.apple.com/sa/app/my-redbox/id1527206418"
   },
   "1139450244": {
@@ -655,7 +655,7 @@
    "name": "منهجي",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 80,
+   "best_rank": 61,
    "url": "https://apps.apple.com/sa/app/%D9%85%D9%86%D9%87%D8%AC%D9%8A/id6444901496"
   },
   "544007664": {
@@ -732,7 +732,7 @@
    "name": "Shadowrocket",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 5,
+   "best_rank": 3,
    "url": "https://apps.apple.com/sa/app/shadowrocket/id932747118"
   },
   "916366645": {
@@ -767,7 +767,7 @@
    "name": "الخلاوي",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 10,
+   "best_rank": 5,
    "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%88%D9%8A/id6747026274"
   },
   "730712409": {
@@ -816,7 +816,7 @@
    "name": "Prepware Remote Pilot UAS",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 17,
+   "best_rank": 14,
    "url": "https://apps.apple.com/sa/app/prepware-remote-pilot-uas/id1135991142"
   },
   "6746649752": {
@@ -1313,7 +1313,7 @@
    "name": "Cute CUT Pro - Video Editor",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 33,
+   "best_rank": 17,
    "url": "https://apps.apple.com/sa/app/cute-cut-pro-video-editor/id618790117"
   },
   "6822738484": {
@@ -1348,7 +1348,7 @@
    "name": "Human Anatomy Atlas 2027",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 93,
+   "best_rank": 16,
    "url": "https://apps.apple.com/sa/app/human-anatomy-atlas-2027/id1117998129"
   },
   "1033342465": {
@@ -1362,7 +1362,7 @@
    "name": "AltoPaint: Oil & Watercolor",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 95,
+   "best_rank": 11,
    "url": "https://apps.apple.com/sa/app/altopaint-oil-watercolor/id6825181273"
   },
   "1164801111": {
@@ -1403,7 +1403,7 @@
    "name": "Platen — Paper & Ink",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 18,
+   "best_rank": 7,
    "url": "https://apps.apple.com/sa/app/platen-paper-ink/id6809529696"
   },
   "541164041": {
@@ -1417,7 +1417,7 @@
    "name": "تنزيلات - Tanzilat",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 47,
+   "best_rank": 16,
    "url": "https://apps.apple.com/sa/app/%D8%AA%D9%86%D8%B2%D9%8A%D9%84%D8%A7%D8%AA-tanzilat/id6837883595"
   },
   "1288723196": {
@@ -1431,14 +1431,14 @@
    "name": "GOSI",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 64,
+   "best_rank": 46,
    "url": "https://apps.apple.com/sa/app/gosi/id6467094116"
   },
   "546505307": {
    "name": "Zoom Workplace",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 65,
+   "best_rank": 51,
    "url": "https://apps.apple.com/sa/app/zoom-workplace/id546505307"
   },
   "6791508204": {
@@ -1466,7 +1466,7 @@
    "name": "Webex",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 88,
+   "best_rank": 44,
    "url": "https://apps.apple.com/sa/app/webex/id833967564"
   },
   "6779910923": {
@@ -1487,7 +1487,7 @@
    "name": "Alibaba.com B2B Trade App",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 93,
+   "best_rank": 84,
    "url": "https://apps.apple.com/sa/app/alibaba-com-b2b-trade-app/id503451073"
   },
   "6504849169": {
@@ -1501,7 +1501,7 @@
    "name": "Google Drive – online backup",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 75,
+   "best_rank": 70,
    "url": "https://apps.apple.com/sa/app/google-drive-online-backup/id507874739"
   },
   "6448106860": {
@@ -1529,7 +1529,7 @@
    "name": "Threema. The Secure Messenger",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 27,
+   "best_rank": 9,
    "url": "https://apps.apple.com/sa/app/threema-the-secure-messenger/id578665578"
   },
   "6447090616": {
@@ -1683,7 +1683,7 @@
    "name": "FL Studio Mobile",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 67,
+   "best_rank": 32,
    "url": "https://apps.apple.com/sa/app/fl-studio-mobile/id432850619"
   },
   "348094874": {
@@ -1725,7 +1725,7 @@
    "name": "Light Pollution Map",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 87,
+   "best_rank": 33,
    "url": "https://apps.apple.com/sa/app/light-pollution-map/id1530464858"
   },
   "593206651": {
@@ -1753,21 +1753,21 @@
    "name": "Najm | نجم",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 72,
+   "best_rank": 56,
    "url": "https://apps.apple.com/sa/app/najm-%D9%86%D8%AC%D9%85/id953140409"
   },
   "1490487307": {
    "name": "Scene Cinemas KSA",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 73,
+   "best_rank": 59,
    "url": "https://apps.apple.com/sa/app/scene-cinemas-ksa/id1490487307"
   },
   "6759830486": {
    "name": "كتبي المدرسيه",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 89,
+   "best_rank": 69,
    "url": "https://apps.apple.com/sa/app/%D9%83%D8%AA%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D9%87/id6759830486"
   },
   "1199065602": {
@@ -1788,14 +1788,14 @@
    "name": "YoungPhoto - Aesthetic Camera",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 39,
+   "best_rank": 26,
    "url": "https://apps.apple.com/sa/app/youngphoto-aesthetic-camera/id6763737180"
   },
   "1500098830": {
    "name": "Video Master Pro",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 40,
+   "best_rank": 28,
    "url": "https://apps.apple.com/sa/app/video-master-pro/id1500098830"
   },
   "1637438059": {
@@ -1942,7 +1942,7 @@
    "name": "My Motorcycle",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 78,
+   "best_rank": 31,
    "url": "https://apps.apple.com/sa/app/my-motorcycle/id6763935772"
   },
   "6738623449": {
@@ -1951,6 +1951,349 @@
    "missing": 0,
    "best_rank": 80,
    "url": "https://apps.apple.com/sa/app/qr-code-generator-scanner-pro/id6738623449"
+  },
+  "1666211271": {
+   "name": "فوز | FOZ",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 17,
+   "url": "https://apps.apple.com/sa/app/%D9%81%D9%88%D8%B2-foz/id1666211271"
+  },
+  "6802289202": {
+   "name": "Walk & Earn +",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 23,
+   "url": "https://apps.apple.com/sa/app/walk-earn/id6802289202"
+  },
+  "6670324846": {
+   "name": "Grok - AI Assistant",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 66,
+   "url": "https://apps.apple.com/sa/app/grok-ai-assistant/id6670324846"
+  },
+  "1508990688": {
+   "name": "EMKAN Finance",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 97,
+   "url": "https://apps.apple.com/sa/app/emkan-finance/id1508990688"
+  },
+  "327963391": {
+   "name": "Pedi STAT",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 27,
+   "url": "https://apps.apple.com/sa/app/pedi-stat/id327963391"
+  },
+  "338887882": {
+   "name": "Prepware Instrument Rating",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 29,
+   "url": "https://apps.apple.com/sa/app/prepware-instrument-rating/id338887882"
+  },
+  "390017969": {
+   "name": "Due - Reminders & Timers",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 30,
+   "url": "https://apps.apple.com/sa/app/due-reminders-timers/id390017969"
+  },
+  "777310222": {
+   "name": "GoodReader PDF Editor & Viewer",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 35,
+   "url": "https://apps.apple.com/sa/app/goodreader-pdf-editor-viewer/id777310222"
+  },
+  "1241909999": {
+   "name": "WorkOutDoors",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 36,
+   "url": "https://apps.apple.com/sa/app/workoutdoors/id1241909999"
+  },
+  "1112548288": {
+   "name": "Image Resizer Pro - image crop",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 37,
+   "url": "https://apps.apple.com/sa/app/image-resizer-pro-image-crop/id1112548288"
+  },
+  "6756866511": {
+   "name": "IIWII: Film Simulation Camera",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 38,
+   "url": "https://apps.apple.com/sa/app/iiwii-film-simulation-camera/id6756866511"
+  },
+  "955687901": {
+   "name": "kirakira+",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 39,
+   "url": "https://apps.apple.com/sa/app/kirakira/id955687901"
+  },
+  "335862325": {
+   "name": "Blower",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 40,
+   "url": "https://apps.apple.com/sa/app/blower/id335862325"
+  },
+  "860809977": {
+   "name": "Fongo World Edition",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 41,
+   "url": "https://apps.apple.com/sa/app/fongo-world-edition/id860809977"
+  },
+  "357577420": {
+   "name": "iWatermark - Watermark Photos",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 42,
+   "url": "https://apps.apple.com/sa/app/iwatermark-watermark-photos/id357577420"
+  },
+  "338890846": {
+   "name": "Prepware ATP FAA Written Exam",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 43,
+   "url": "https://apps.apple.com/sa/app/prepware-atp-faa-written-exam/id338890846"
+  },
+  "495546638": {
+   "name": "Thermo-hygrometer",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 44,
+   "url": "https://apps.apple.com/sa/app/thermo-hygrometer/id495546638"
+  },
+  "1389698721": {
+   "name": "Plantale",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 45,
+   "url": "https://apps.apple.com/sa/app/plantale/id1389698721"
+  },
+  "1503486606": {
+   "name": "C Code Develop",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 46,
+   "url": "https://apps.apple.com/sa/app/c-code-develop/id1503486606"
+  },
+  "1497473331": {
+   "name": "iSTB",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 47,
+   "url": "https://apps.apple.com/sa/app/istb/id1497473331"
+  },
+  "931231254": {
+   "name": "iWatermark+ Watermark Add Logo",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 48,
+   "url": "https://apps.apple.com/sa/app/iwatermark-watermark-add-logo/id931231254"
+  },
+  "1481719060": {
+   "name": "BA Financial Calculator (PRO)",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 49,
+   "url": "https://apps.apple.com/sa/app/ba-financial-calculator-pro/id1481719060"
+  },
+  "1671248086": {
+   "name": "Puppetry: AI Talking Photos",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 50,
+   "url": "https://apps.apple.com/sa/app/puppetry-ai-talking-photos/id1671248086"
+  },
+  "1526109158": {
+   "name": "Up Next Soccer",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 51,
+   "url": "https://apps.apple.com/sa/app/up-next-soccer/id1526109158"
+  },
+  "503641946": {
+   "name": "HP 12c Financial Calculator",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 52,
+   "url": "https://apps.apple.com/sa/app/hp-12c-financial-calculator/id503641946"
+  },
+  "6759071028": {
+   "name": "A32X Tools · A320 ECAM Resets",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 53,
+   "url": "https://apps.apple.com/sa/app/a32x-tools-a320-ecam-resets/id6759071028"
+  },
+  "6757775860": {
+   "name": "Wonder Mail - Inbox Cleaner",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 54,
+   "url": "https://apps.apple.com/sa/app/wonder-mail-inbox-cleaner/id6757775860"
+  },
+  "333181506": {
+   "name": "SpiroDoodle",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 55,
+   "url": "https://apps.apple.com/sa/app/spirodoodle/id333181506"
+  },
+  "332752870": {
+   "name": "Ship Captain's Medical Guide",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 56,
+   "url": "https://apps.apple.com/sa/app/ship-captains-medical-guide/id332752870"
+  },
+  "1109685198": {
+   "name": "Currency – Minimal Converter",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 57,
+   "url": "https://apps.apple.com/sa/app/currency-minimal-converter/id1109685198"
+  },
+  "6761265689": {
+   "name": "Large Video Tool",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 58,
+   "url": "https://apps.apple.com/sa/app/large-video-tool/id6761265689"
+  },
+  "1607469907": {
+   "name": "ECG Stat",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 59,
+   "url": "https://apps.apple.com/sa/app/ecg-stat/id1607469907"
+  },
+  "300973416": {
+   "name": "TypeIt4Me Touch",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 60,
+   "url": "https://apps.apple.com/sa/app/typeit4me-touch/id300973416"
+  },
+  "6831411024": {
+   "name": "C.ARP AUv3",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 61,
+   "url": "https://apps.apple.com/sa/app/c-arp-auv3/id6831411024"
+  },
+  "6829855382": {
+   "name": "Platen Writer",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 62,
+   "url": "https://apps.apple.com/sa/app/platen-writer/id6829855382"
+  },
+  "6829525653": {
+   "name": "Sumline: Tape Calculator",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 63,
+   "url": "https://apps.apple.com/sa/app/sumline-tape-calculator/id6829525653"
+  },
+  "6779987108": {
+   "name": "ArcoMeter - GPS Speedometer",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 64,
+   "url": "https://apps.apple.com/sa/app/arcometer-gps-speedometer/id6779987108"
+  },
+  "6760891744": {
+   "name": "NIHSS Calculator",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 65,
+   "url": "https://apps.apple.com/sa/app/nihss-calculator/id6760891744"
+  },
+  "901757157": {
+   "name": "Balance Sheet",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 66,
+   "url": "https://apps.apple.com/sa/app/balance-sheet/id901757157"
+  },
+  "649761691": {
+   "name": "Stark Bodyweight",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 67,
+   "url": "https://apps.apple.com/sa/app/stark-bodyweight/id649761691"
+  },
+  "1085978097": {
+   "name": "Pythonista 3",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 85,
+   "url": "https://apps.apple.com/sa/app/pythonista-3/id1085978097"
+  },
+  "6739187267": {
+   "name": "IAM WALLET",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 86,
+   "url": "https://apps.apple.com/sa/app/iam-wallet/id6739187267"
+  },
+  "907210971": {
+   "name": "Blaze & the Monster Machines",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 87,
+   "url": "https://apps.apple.com/sa/app/blaze-the-monster-machines/id907210971"
+  },
+  "338889475": {
+   "name": "Prepware Commercial Pilot Test",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 90,
+   "url": "https://apps.apple.com/sa/app/prepware-commercial-pilot-test/id338889475"
+  },
+  "6826204263": {
+   "name": "Fart Together!",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 92,
+   "url": "https://apps.apple.com/sa/app/fart-together/id6826204263"
+  },
+  "1153329621": {
+   "name": "المصحف المعلم للشيخ الحصري",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 94,
+   "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D8%AD%D8%B5%D8%B1%D9%8A/id1153329621"
+  },
+  "6838253292": {
+   "name": "Drink the Ocean!",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 96,
+   "url": "https://apps.apple.com/sa/app/drink-the-ocean/id6838253292"
+  },
+  "286799607": {
+   "name": "Cleartune",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 97,
+   "url": "https://apps.apple.com/sa/app/cleartune/id286799607"
+  },
+  "330247123": {
+   "name": "Sun Seeker - Tracker & Compass",
+   "first_seen": "2026-12-07",
+   "missing": 0,
+   "best_rank": 99,
+   "url": "https://apps.apple.com/sa/app/sun-seeker-tracker-compass/id330247123"
   }
  },
  "last_charts": {
@@ -1960,206 +2303,206 @@
    "6473753684": 3,
    "6754709202": 4,
    "6448311069": 5,
-   "6752603715": 6,
-   "1482746718": 7,
+   "1482746718": 6,
+   "6809529696": 7,
    "6463204586": 8,
    "1113153706": 9,
-   "1528970623": 10,
-   "284815942": 11,
-   "6737783441": 12,
-   "1484296272": 13,
-   "6458546150": 14,
-   "6809328945": 15,
-   "6813012717": 16,
-   "1048518592": 17,
-   "6809529696": 18,
-   "1004966456": 19,
-   "1598909871": 20,
+   "6809328945": 10,
+   "1484296272": 11,
+   "6458546150": 12,
+   "284815942": 13,
+   "1528970623": 14,
+   "1048518592": 15,
+   "6837883595": 16,
+   "1666211271": 17,
+   "1004966456": 18,
+   "6752603715": 19,
+   "1620153149": 20,
    "1662451643": 21,
-   "1620153149": 22,
-   "535886823": 23,
+   "1598909871": 22,
+   "6802289202": 23,
    "1500855883": 24,
-   "422689480": 25,
-   "1533512531": 26,
-   "1269038866": 27,
-   "310633997": 28,
-   "585027354": 29,
-   "6786701577": 30,
-   "808807355": 31,
-   "835599320": 32,
-   "1613539452": 33,
-   "686449807": 34,
-   "297606951": 35,
-   "1528022364": 36,
-   "1386412985": 37,
-   "447188370": 38,
-   "1459266578": 39,
-   "524362642": 40,
-   "6448463619": 41,
-   "1472508112": 42,
-   "333903271": 43,
-   "544007664": 44,
-   "324684580": 45,
-   "389801252": 46,
-   "6837883595": 47,
-   "6477774492": 48,
+   "1533512531": 25,
+   "1269038866": 26,
+   "6448463619": 27,
+   "1524792474": 28,
+   "1459266578": 29,
+   "535886823": 30,
+   "1462286908": 31,
+   "1613539452": 32,
+   "297606951": 33,
+   "1528022364": 34,
+   "6443902847": 35,
+   "808807355": 36,
+   "6786701577": 37,
+   "686449807": 38,
+   "422689480": 39,
+   "494312967": 40,
+   "524362642": 41,
+   "585027354": 42,
+   "6477774492": 43,
+   "833967564": 44,
+   "1386412985": 45,
+   "6467094116": 46,
+   "669495038": 47,
+   "333903271": 48,
    "596011949": 49,
-   "1524792474": 50,
-   "878577184": 51,
-   "494312967": 52,
-   "1462286908": 53,
-   "6742008986": 54,
-   "662557215": 55,
-   "669495038": 56,
-   "868704084": 57,
-   "6443902847": 58,
-   "1559864940": 59,
-   "541164041": 60,
-   "6836876321": 61,
-   "284882215": 62,
-   "535777677": 63,
-   "6467094116": 64,
-   "546505307": 65,
-   "6739617555": 66,
-   "6468667896": 67,
-   "1636235979": 68,
-   "6514312894": 69,
-   "429047995": 70,
-   "368677368": 71,
-   "953140409": 72,
-   "1490487307": 73,
+   "6813012717": 50,
+   "546505307": 51,
+   "324684580": 52,
+   "1472508112": 53,
+   "662557215": 54,
+   "6468667896": 55,
+   "953140409": 56,
+   "878577184": 57,
+   "868704084": 58,
+   "1490487307": 59,
+   "535777677": 60,
+   "6444901496": 61,
+   "368677368": 62,
+   "6836876321": 63,
+   "1010631459": 64,
+   "6742008986": 65,
+   "6670324846": 66,
+   "6745820631": 67,
+   "310633997": 68,
+   "6759830486": 69,
+   "507874739": 70,
+   "541164041": 71,
+   "6737783441": 72,
+   "1636235979": 73,
    "1593644558": 74,
-   "507874739": 75,
-   "1010631459": 76,
-   "6837371460": 77,
-   "1370293473": 78,
-   "1668637683": 79,
-   "6444901496": 80,
-   "6759821374": 81,
-   "6469515422": 82,
-   "1667558506": 83,
-   "6745820631": 84,
-   "1492900777": 85,
-   "6446452995": 86,
-   "6827984338": 87,
-   "1434401416": 88,
-   "6759830486": 89,
-   "1545109647": 90,
-   "681487514": 91,
-   "375539359": 92,
-   "1527206418": 93,
-   "436672029": 94,
-   "503451073": 95,
-   "1288723196": 96,
-   "1199065602": 97,
-   "1178701124": 98,
-   "6741577124": 99,
-   "1363295457": 100
+   "6739617555": 75,
+   "1527206418": 76,
+   "6759821374": 77,
+   "1668637683": 78,
+   "389801252": 79,
+   "1667558506": 80,
+   "1434401416": 81,
+   "6446452995": 82,
+   "6837371460": 83,
+   "503451073": 84,
+   "6791508204": 85,
+   "6827984338": 86,
+   "1559864940": 87,
+   "6469515422": 88,
+   "983156458": 89,
+   "1178701124": 90,
+   "1370293473": 91,
+   "436672029": 92,
+   "1363295457": 93,
+   "1545109647": 94,
+   "375539359": 95,
+   "835599320": 96,
+   "1508990688": 97,
+   "6514312894": 98,
+   "429047995": 99,
+   "284882215": 100
   },
   "top-paid": {
    "6473904105": 1,
    "6788161279": 2,
-   "373493387": 3,
-   "526746047": 4,
-   "932747118": 5,
-   "1502036298": 6,
+   "932747118": 3,
+   "373493387": 4,
+   "6747026274": 5,
+   "526746047": 6,
    "916366645": 7,
-   "364876095": 8,
-   "686077611": 9,
-   "6747026274": 10,
-   "1531291914": 11,
+   "1502036298": 8,
+   "578665578": 9,
+   "403684733": 10,
+   "6825181273": 11,
    "6447090616": 12,
-   "6822194774": 13,
-   "403684733": 14,
-   "1643305332": 15,
-   "1672085276": 16,
-   "405835358": 17,
-   "338893931": 18,
-   "904237743": 19,
-   "317809458": 20,
-   "288054534": 21,
-   "1164801111": 22,
-   "6816896250": 23,
-   "6839392405": 24,
-   "1135991142": 25,
-   "6784230126": 26,
-   "6758236859": 27,
-   "6741474933": 28,
-   "926015463": 29,
-   "6448106860": 30,
-   "892347083": 31,
-   "730712409": 32,
-   "618790117": 33,
-   "6769896967": 34,
-   "6759358968": 35,
-   "841875549": 36,
-   "6760141471": 37,
-   "578665578": 38,
-   "6763737180": 39,
-   "1500098830": 40,
-   "1637438059": 41,
-   "301387274": 42,
-   "333195169": 43,
-   "586149216": 44,
-   "1475973021": 45,
-   "1116905928": 46,
-   "375819093": 47,
-   "484090401": 48,
-   "1321932608": 49,
-   "6443982747": 50,
-   "680169170": 51,
-   "534227095": 52,
-   "580021198": 53,
-   "1326693810": 54,
-   "491299921": 55,
-   "6446178861": 56,
-   "659630807": 57,
-   "1631790409": 58,
-   "478643661": 59,
-   "1438597800": 60,
-   "1561469931": 61,
-   "922965559": 62,
-   "414141811": 63,
-   "430978753": 64,
-   "1038892737": 65,
-   "1547589409": 66,
-   "1197485766": 67,
-   "358387701": 68,
-   "6743685377": 69,
-   "1584943153": 70,
-   "6812445206": 71,
-   "6776000447": 72,
-   "6443750571": 73,
-   "718826060": 74,
-   "6821562484": 75,
-   "6816836598": 76,
-   "6784976847": 77,
-   "6763935772": 78,
-   "6742157560": 79,
-   "6738623449": 80,
-   "1453938438": 81,
-   "1661419573": 82,
-   "6746649752": 83,
-   "679454835": 84,
-   "6670143456": 85,
-   "6821710782": 86,
-   "784265988": 87,
-   "6840914221": 88,
-   "6809803939": 89,
-   "6444631986": 90,
-   "432883320": 91,
-   "650684932": 92,
-   "404990064": 93,
-   "378120971": 94,
-   "432850619": 95,
-   "348094874": 96,
-   "499470113": 97,
-   "1352779074": 98,
-   "1505636751": 99,
-   "1643199620": 100
+   "1643305332": 13,
+   "1135991142": 14,
+   "6822194774": 15,
+   "1117998129": 16,
+   "618790117": 17,
+   "686077611": 18,
+   "405835358": 19,
+   "338893931": 20,
+   "364876095": 21,
+   "6769896967": 22,
+   "6839392405": 23,
+   "892347083": 24,
+   "730712409": 25,
+   "6763737180": 26,
+   "327963391": 27,
+   "1500098830": 28,
+   "338887882": 29,
+   "390017969": 30,
+   "6763935772": 31,
+   "432850619": 32,
+   "1530464858": 33,
+   "904237743": 34,
+   "777310222": 35,
+   "1241909999": 36,
+   "1112548288": 37,
+   "6756866511": 38,
+   "955687901": 39,
+   "335862325": 40,
+   "860809977": 41,
+   "357577420": 42,
+   "338890846": 43,
+   "495546638": 44,
+   "1389698721": 45,
+   "1503486606": 46,
+   "1497473331": 47,
+   "931231254": 48,
+   "1481719060": 49,
+   "1671248086": 50,
+   "1526109158": 51,
+   "503641946": 52,
+   "6759071028": 53,
+   "6757775860": 54,
+   "333181506": 55,
+   "332752870": 56,
+   "1109685198": 57,
+   "6761265689": 58,
+   "1607469907": 59,
+   "300973416": 60,
+   "6831411024": 61,
+   "6829855382": 62,
+   "6829525653": 63,
+   "6779987108": 64,
+   "6760891744": 65,
+   "901757157": 66,
+   "649761691": 67,
+   "1531291914": 68,
+   "1672085276": 69,
+   "317809458": 70,
+   "288054534": 71,
+   "1164801111": 72,
+   "6760141471": 73,
+   "6816896250": 74,
+   "6784230126": 75,
+   "6758236859": 76,
+   "404990064": 77,
+   "499470113": 78,
+   "1505636751": 79,
+   "6741474933": 80,
+   "926015463": 81,
+   "6448106860": 82,
+   "6759358968": 83,
+   "841875549": 84,
+   "1085978097": 85,
+   "6739187267": 86,
+   "907210971": 87,
+   "301387274": 88,
+   "1637438059": 89,
+   "338889475": 90,
+   "333195169": 91,
+   "6826204263": 92,
+   "586149216": 93,
+   "1153329621": 94,
+   "1475973021": 95,
+   "6838253292": 96,
+   "286799607": 97,
+   "1116905928": 98,
+   "330247123": 99,
+   "375819093": 100
   }
  },
  "removed": [],
- "runs": 4,
+ "runs": 5,
  "last_run": "2026-12-07"
 }
