@@ -109,14 +109,14 @@
    "name": "Keeta - Food Delivery",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 14,
+   "best_rank": 11,
    "url": "https://apps.apple.com/sa/app/keeta-food-delivery/id1662451643"
   },
   "1620153149": {
    "name": "Ninja - نينجا",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 17,
+   "best_rank": 14,
    "url": "https://apps.apple.com/sa/app/ninja-%D9%86%D9%8A%D9%86%D8%AC%D8%A7/id1620153149"
   },
   "1269038866": {
@@ -193,7 +193,7 @@
    "name": "mystc KSA",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 28,
+   "best_rank": 26,
    "url": "https://apps.apple.com/sa/app/mystc-ksa/id808807355"
   },
   "1528022364": {
@@ -214,14 +214,14 @@
    "name": "Google Maps",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 25,
+   "best_rank": 16,
    "url": "https://apps.apple.com/sa/app/google-maps/id585027354"
   },
   "596011949": {
    "name": "HungerStation - Food Delivery",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 32,
+   "best_rank": 24,
    "url": "https://apps.apple.com/sa/app/hungerstation-food-delivery/id596011949"
   },
   "1598909871": {
@@ -319,7 +319,7 @@
    "name": "webook.com – fun things to do",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 46,
+   "best_rank": 32,
    "url": "https://apps.apple.com/sa/app/webook-com-fun-things-to-do/id6468667896"
   },
   "535777677": {
@@ -333,7 +333,7 @@
    "name": "alrajhi bank",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 42,
+   "best_rank": 40,
    "url": "https://apps.apple.com/sa/app/alrajhi-bank/id1472508112"
   },
   "1386412985": {
@@ -368,7 +368,7 @@
    "name": "VOX Cinemas App",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 35,
+   "best_rank": 19,
    "url": "https://apps.apple.com/sa/app/vox-cinemas-app/id669495038"
   },
   "1528970623": {
@@ -445,7 +445,7 @@
    "name": "Uber: Rides, eats, and more",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 57,
+   "best_rank": 56,
    "url": "https://apps.apple.com/sa/app/uber-rides-eats-and-more/id368677368"
   },
   "1545109647": {
@@ -465,7 +465,7 @@
   "6837371460": {
    "name": "Ome TV: FrameLab",
    "first_seen": "2026-12-06",
-   "missing": 4,
+   "missing": 5,
    "best_rank": 56,
    "url": "https://apps.apple.com/sa/app/ome-tv-framelab/id6837371460",
    "removed_on": "2026-12-08",
@@ -502,9 +502,11 @@
   "1636235979": {
    "name": "ReelShort - Stream Drama & TV",
    "first_seen": "2026-12-06",
-   "missing": 1,
+   "missing": 2,
    "best_rank": 49,
-   "url": "https://apps.apple.com/sa/app/reelshort-stream-drama-tv/id1636235979"
+   "url": "https://apps.apple.com/sa/app/reelshort-stream-drama-tv/id1636235979",
+   "removed_on": "2026-12-11",
+   "scope": "من كل المتاجر"
   },
   "1315586892": {
    "name": "stc tv",
@@ -538,7 +540,7 @@
    "name": "ALBAIK",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 77,
+   "best_rank": 69,
    "url": "https://apps.apple.com/sa/app/albaik/id1514349620"
   },
   "835599320": {
@@ -636,7 +638,7 @@
    "name": "Discord – Talk, Play, Hang Out",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 76,
+   "best_rank": 66,
    "url": "https://apps.apple.com/sa/app/discord-talk-play-hang-out/id985746746"
   },
   "6746764325": {
@@ -699,7 +701,7 @@
    "name": "Jahez - جاهز",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 91,
+   "best_rank": 74,
    "url": "https://apps.apple.com/sa/app/jahez-%D8%AC%D8%A7%D9%87%D8%B2/id1137352156"
   },
   "6473904105": {
@@ -713,7 +715,7 @@
    "name": "ازرع | Azr3",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 2,
+   "best_rank": 1,
    "url": "https://apps.apple.com/sa/app/%D8%A7%D8%B2%D8%B1%D8%B9-azr3/id6788161279"
   },
   "526746047": {
@@ -748,7 +750,7 @@
    "name": "TypeDraw",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 7,
+   "best_rank": 6,
    "url": "https://apps.apple.com/sa/app/typedraw/id6822194774"
   },
   "364876095": {
@@ -881,7 +883,7 @@
    "name": "Salatuk - صلاتك",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 9,
+   "best_rank": 5,
    "url": "https://apps.apple.com/sa/app/salatuk-%D8%B5%D9%84%D8%A7%D8%AA%D9%83/id686077611"
   },
   "6809803939": {
@@ -1021,7 +1023,7 @@
    "name": "Arrow GPS Offline",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 19,
+   "best_rank": 17,
    "url": "https://apps.apple.com/sa/app/arrow-gps-offline/id6760430781"
   },
   "6447713493": {
@@ -1035,7 +1037,7 @@
    "name": "Rarevision VHS: Retro Cam",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 48,
+   "best_rank": 16,
    "url": "https://apps.apple.com/sa/app/rarevision-vhs-retro-cam/id679454835"
   },
   "6760764479": {
@@ -1223,7 +1225,7 @@
   "1148178499": {
    "name": "CameraPixels PRO",
    "first_seen": "2026-12-06",
-   "missing": 2,
+   "missing": 3,
    "best_rank": 75,
    "url": "https://apps.apple.com/sa/app/camerapixels-pro/id1148178499",
    "removed_on": "2026-12-10",
@@ -1303,21 +1305,21 @@
    "name": "Ripple Player",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 31,
+   "best_rank": 30,
    "url": "https://apps.apple.com/sa/app/ripple-player/id6828347986"
   },
   "6817070335": {
    "name": "Deck-Man: Cassette Player",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 87,
+   "best_rank": 54,
    "url": "https://apps.apple.com/sa/app/deck-man-cassette-player/id6817070335"
   },
   "618790117": {
    "name": "Cute CUT Pro - Video Editor",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 13,
+   "best_rank": 12,
    "url": "https://apps.apple.com/sa/app/cute-cut-pro-video-editor/id618790117"
   },
   "6822738484": {
@@ -1338,7 +1340,7 @@
    "name": "Chairgun Elite Ballistic Tool",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 59,
+   "best_rank": 34,
    "url": "https://apps.apple.com/sa/app/chairgun-elite-ballistic-tool/id1553055273"
   },
   "6803329435": {
@@ -1463,7 +1465,7 @@
    "name": "Jeeny - Book Affordable Rides",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 78,
+   "best_rank": 68,
    "url": "https://apps.apple.com/sa/app/jeeny-book-affordable-rides/id1178701124"
   },
   "833967564": {
@@ -1484,7 +1486,7 @@
    "name": "SNB Mobile",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 71,
+   "best_rank": 70,
    "url": "https://apps.apple.com/sa/app/snb-mobile/id1593644558"
   },
   "503451073": {
@@ -1764,7 +1766,7 @@
    "name": "Scene Cinemas KSA",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 40,
+   "best_rank": 34,
    "url": "https://apps.apple.com/sa/app/scene-cinemas-ksa/id1490487307"
   },
   "6759830486": {
@@ -1778,7 +1780,7 @@
    "name": "طرب الفيديو",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 97,
+   "best_rank": 93,
    "url": "https://apps.apple.com/sa/app/%D8%B7%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/id1199065602"
   },
   "841875549": {
@@ -1988,7 +1990,7 @@
    "name": "Pedi STAT",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 21,
+   "best_rank": 20,
    "url": "https://apps.apple.com/sa/app/pedi-stat/id327963391"
   },
   "338887882": {
@@ -2135,7 +2137,7 @@
    "name": "A32X Tools · A320 ECAM Resets",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 53,
+   "best_rank": 43,
    "url": "https://apps.apple.com/sa/app/a32x-tools-a320-ecam-resets/id6759071028"
   },
   "6757775860": {
@@ -2240,7 +2242,7 @@
    "name": "Pythonista 3",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 85,
+   "best_rank": 51,
    "url": "https://apps.apple.com/sa/app/pythonista-3/id1085978097"
   },
   "6739187267": {
@@ -2555,7 +2557,7 @@
    "name": "Flashcard Hero",
    "first_seen": "2026-12-08",
    "missing": 0,
-   "best_rank": 44,
+   "best_rank": 40,
    "url": "https://apps.apple.com/sa/app/flashcard-hero/id650812005"
   },
   "549390700": {
@@ -2618,7 +2620,7 @@
    "name": "Vaza | فازا",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 39,
+   "best_rank": 21,
    "url": "https://apps.apple.com/sa/app/vaza-%D9%81%D8%A7%D8%B2%D8%A7/id6827122371"
   },
   "6827272675": {
@@ -2653,7 +2655,7 @@
    "name": "Play Cinemas",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 81,
+   "best_rank": 45,
    "url": "https://apps.apple.com/sa/app/play-cinemas/id6449349333"
   },
   "6785498162": {
@@ -2667,14 +2669,14 @@
    "name": "Empire Cinemas",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 98,
+   "best_rank": 83,
    "url": "https://apps.apple.com/sa/app/empire-cinemas/id1459864736"
   },
   "1217507712": {
    "name": "McDonald's",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 100,
+   "best_rank": 85,
    "url": "https://apps.apple.com/sa/app/mcdonalds/id1217507712"
   },
   "6839016973": {
@@ -2758,7 +2760,7 @@
    "name": "Pediatric Blood Pressure",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 52,
+   "best_rank": 36,
    "url": "https://apps.apple.com/sa/app/pediatric-blood-pressure/id1448966121"
   },
   "1113002956": {
@@ -2933,7 +2935,7 @@
    "name": "MyCards: Credit Card Tracker",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 60,
+   "best_rank": 19,
    "url": "https://apps.apple.com/sa/app/mycards-credit-card-tracker/id6759859325"
   },
   "518353984": {
@@ -3031,7 +3033,7 @@
    "name": "Engine Sounds & Car Dashboard",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 95,
+   "best_rank": 37,
    "url": "https://apps.apple.com/sa/app/engine-sounds-car-dashboard/id6826361199"
   },
   "6749599497": {
@@ -3040,212 +3042,484 @@
    "missing": 0,
    "best_rank": 98,
    "url": "https://apps.apple.com/sa/app/blood-sugar-tracker-bs-log/id6749599497"
+  },
+  "6760173601": {
+   "name": "Muse from Meta",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 1,
+   "url": "https://apps.apple.com/sa/app/muse-from-meta/id6760173601"
+  },
+  "6801714627": {
+   "name": "Speaker Care & Water Eject",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 77,
+   "url": "https://apps.apple.com/sa/app/speaker-care-water-eject/id6801714627"
+  },
+  "1559882070": {
+   "name": "Ministry of HRSD",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 88,
+   "url": "https://apps.apple.com/sa/app/ministry-of-hrsd/id1559882070"
+  },
+  "1261376385": {
+   "name": "REDTAG - Online Shopping App",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 89,
+   "url": "https://apps.apple.com/sa/app/redtag-online-shopping-app/id1261376385"
+  },
+  "6803276000": {
+   "name": "Claude Duet by Anthropic",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 91,
+   "url": "https://apps.apple.com/sa/app/claude-duet-by-anthropic/id6803276000"
+  },
+  "1621531549": {
+   "name": "Adblocker For YouTube Videos",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 21,
+   "url": "https://apps.apple.com/sa/app/adblocker-for-youtube-videos/id1621531549"
+  },
+  "1527022381": {
+   "name": "Speeche Pro - Voice Dictation",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 22,
+   "url": "https://apps.apple.com/sa/app/speeche-pro-voice-dictation/id1527022381"
+  },
+  "1443085255": {
+   "name": "Calculator -Classic Calculator",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 24,
+   "url": "https://apps.apple.com/sa/app/calculator-classic-calculator/id1443085255"
+  },
+  "378503081": {
+   "name": "Groundwire: VoIP SIP Softphone",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 45,
+   "url": "https://apps.apple.com/sa/app/groundwire-voip-sip-softphone/id378503081"
+  },
+  "1450650398": {
+   "name": "Beastcam - Pro Camera",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 52,
+   "url": "https://apps.apple.com/sa/app/beastcam-pro-camera/id1450650398"
+  },
+  "6807886879": {
+   "name": "TerraGrid: MGRS Tactical GPS",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 53,
+   "url": "https://apps.apple.com/sa/app/terragrid-mgrs-tactical-gps/id6807886879"
+  },
+  "335709058": {
+   "name": "Stylebook",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 55,
+   "url": "https://apps.apple.com/sa/app/stylebook/id335709058"
+  },
+  "467923185": {
+   "name": "Loopy HD: Looper",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 56,
+   "url": "https://apps.apple.com/sa/app/loopy-hd-looper/id467923185"
+  },
+  "289679295": {
+   "name": "Guidance: Islamic Prayer Times",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 57,
+   "url": "https://apps.apple.com/sa/app/guidance-islamic-prayer-times/id289679295"
+  },
+  "294631159": {
+   "name": "WeatherPro",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 58,
+   "url": "https://apps.apple.com/sa/app/weatherpro/id294631159"
+  },
+  "321293183": {
+   "name": "DashCommand - OBD-II Gauges",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 59,
+   "url": "https://apps.apple.com/sa/app/dashcommand-obd-ii-gauges/id321293183"
+  },
+  "349630670": {
+   "name": "Maybe Baby™ Fertility Tracker",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 60,
+   "url": "https://apps.apple.com/sa/app/maybe-baby-fertility-tracker/id349630670"
+  },
+  "6648776878": {
+   "name": "Vidi · Media Center",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 61,
+   "url": "https://apps.apple.com/sa/app/vidi-media-center/id6648776878"
+  },
+  "1075301033": {
+   "name": "My Town : Stores",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 62,
+   "url": "https://apps.apple.com/sa/app/my-town-stores/id1075301033"
+  },
+  "314192799": {
+   "name": "Acrobits: VoIP SIP Softphone",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 63,
+   "url": "https://apps.apple.com/sa/app/acrobits-voip-sip-softphone/id314192799"
+  },
+  "936694037": {
+   "name": "Voice Recorder - Audio Record",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 64,
+   "url": "https://apps.apple.com/sa/app/voice-recorder-audio-record/id936694037"
+  },
+  "307219387": {
+   "name": "BrainWave™: 40 Binaural Series",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 65,
+   "url": "https://apps.apple.com/sa/app/brainwave-40-binaural-series/id307219387"
+  },
+  "732245213": {
+   "name": "Voice Analyst: Pitch & Volume",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 66,
+   "url": "https://apps.apple.com/sa/app/voice-analyst-pitch-volume/id732245213"
+  },
+  "1645489974": {
+   "name": "King Khalid Airport (RUH) Info",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 67,
+   "url": "https://apps.apple.com/sa/app/king-khalid-airport-ruh-info/id1645489974"
+  },
+  "6739179322": {
+   "name": "WristShorts for YouTube",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 68,
+   "url": "https://apps.apple.com/sa/app/wristshorts-for-youtube/id6739179322"
+  },
+  "1031040636": {
+   "name": "787 Flow & Emergency Trainer",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 69,
+   "url": "https://apps.apple.com/sa/app/787-flow-emergency-trainer/id1031040636"
+  },
+  "6787450228": {
+   "name": "eltayibat",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 70,
+   "url": "https://apps.apple.com/sa/app/eltayibat/id6787450228"
+  },
+  "1146991999": {
+   "name": "Tongo Music - for kids",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 71,
+   "url": "https://apps.apple.com/sa/app/tongo-music-for-kids/id1146991999"
+  },
+  "6748374538": {
+   "name": "Logic Circuits Simulator",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 72,
+   "url": "https://apps.apple.com/sa/app/logic-circuits-simulator/id6748374538"
+  },
+  "6761010287": {
+   "name": "iCTProtocol",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 73,
+   "url": "https://apps.apple.com/sa/app/ictprotocol/id6761010287"
+  },
+  "6446802331": {
+   "name": "Infusion Calculator (WH)",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 74,
+   "url": "https://apps.apple.com/sa/app/infusion-calculator-wh/id6446802331"
+  },
+  "1271283728": {
+   "name": "GoTV - M3U IPTV Player",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 75,
+   "url": "https://apps.apple.com/sa/app/gotv-m3u-iptv-player/id1271283728"
+  },
+  "6779939767": {
+   "name": "Runa: RPG Maker & VN Player",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 76,
+   "url": "https://apps.apple.com/sa/app/runa-rpg-maker-vn-player/id6779939767"
+  },
+  "6767614189": {
+   "name": "Harakat Lens",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 77,
+   "url": "https://apps.apple.com/sa/app/harakat-lens/id6767614189"
+  },
+  "6842850897": {
+   "name": "Drain It All",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 78,
+   "url": "https://apps.apple.com/sa/app/drain-it-all/id6842850897"
+  },
+  "6833418964": {
+   "name": "Potato Please",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 79,
+   "url": "https://apps.apple.com/sa/app/potato-please/id6833418964"
+  },
+  "6757088179": {
+   "name": "CompassSky+",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 80,
+   "url": "https://apps.apple.com/sa/app/compasssky/id6757088179"
+  },
+  "6528674966": {
+   "name": "PC Color Mixer",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 81,
+   "url": "https://apps.apple.com/sa/app/pc-color-mixer/id6528674966"
+  },
+  "1021162460": {
+   "name": "Chords Compass",
+   "first_seen": "2026-12-11",
+   "missing": 0,
+   "best_rank": 82,
+   "url": "https://apps.apple.com/sa/app/chords-compass/id1021162460"
   }
  },
  "last_charts": {
   "top-free": {
-   "1641486558": 1,
-   "6477489729": 2,
-   "6473753684": 3,
-   "686449807": 4,
-   "6448311069": 5,
-   "1482746718": 6,
-   "6754709202": 7,
-   "1048518592": 8,
-   "1666211271": 9,
-   "6463204586": 10,
-   "1484296272": 11,
-   "6458546150": 12,
-   "284815942": 13,
-   "1662451643": 14,
+   "6760173601": 1,
+   "1641486558": 2,
+   "6477489729": 3,
+   "6473753684": 4,
+   "1482746718": 5,
+   "6448311069": 6,
+   "686449807": 7,
+   "6463204586": 8,
+   "6754709202": 9,
+   "1048518592": 10,
+   "1662451643": 11,
+   "284815942": 12,
+   "6458546150": 13,
+   "1620153149": 14,
    "6809328945": 15,
-   "1004966456": 16,
-   "1620153149": 17,
+   "585027354": 16,
+   "1004966456": 17,
    "1500855883": 18,
-   "1598909871": 19,
-   "6809529696": 20,
-   "6448463619": 21,
-   "1269038866": 22,
-   "535886823": 23,
-   "422689480": 24,
-   "585027354": 25,
-   "1459266578": 26,
-   "1533512531": 27,
-   "1613539452": 28,
-   "1113153706": 29,
-   "333903271": 30,
-   "6443902847": 31,
-   "297606951": 32,
-   "808807355": 33,
-   "1528022364": 34,
-   "596011949": 35,
-   "669495038": 36,
-   "310633997": 37,
-   "1386412985": 38,
-   "6827122371": 39,
-   "6467094116": 40,
-   "6798327313": 41,
-   "1524792474": 42,
-   "6813012717": 43,
-   "835599320": 44,
-   "1472508112": 45,
-   "389801252": 46,
-   "1490487307": 47,
-   "524362642": 48,
-   "878577184": 49,
-   "1462286908": 50,
-   "1528970623": 51,
-   "544007664": 52,
-   "447188370": 53,
-   "833967564": 54,
-   "6786701577": 55,
-   "503451073": 56,
-   "6827272675": 57,
-   "6477774492": 58,
+   "669495038": 19,
+   "1598909871": 20,
+   "6827122371": 21,
+   "1533512531": 22,
+   "1666211271": 23,
+   "596011949": 24,
+   "1269038866": 25,
+   "808807355": 26,
+   "1484296272": 27,
+   "422689480": 28,
+   "6448463619": 29,
+   "1528022364": 30,
+   "1613539452": 31,
+   "6468667896": 32,
+   "535886823": 33,
+   "1490487307": 34,
+   "6477774492": 35,
+   "835599320": 36,
+   "6467094116": 37,
+   "6443902847": 38,
+   "310633997": 39,
+   "1472508112": 40,
+   "447188370": 41,
+   "1113153706": 42,
+   "6786701577": 43,
+   "297606951": 44,
+   "6449349333": 45,
+   "1386412985": 46,
+   "544007664": 47,
+   "833967564": 48,
+   "1459266578": 49,
+   "389801252": 50,
+   "1524792474": 51,
+   "6813012717": 52,
+   "878577184": 53,
+   "333903271": 54,
+   "524362642": 55,
+   "368677368": 56,
+   "494312967": 57,
+   "6809529696": 58,
    "1585778338": 59,
-   "494312967": 60,
-   "1315586892": 61,
-   "1010631459": 62,
-   "662557215": 63,
+   "1010631459": 60,
+   "1462286908": 61,
+   "662557215": 62,
+   "503451073": 63,
    "284882215": 64,
-   "6468667896": 65,
-   "6745820631": 66,
-   "868704084": 67,
-   "1370293473": 68,
-   "6590628973": 69,
-   "1667558506": 70,
-   "429047995": 71,
-   "546505307": 72,
-   "6791508204": 73,
-   "368677368": 74,
-   "324684580": 75,
-   "985746746": 76,
-   "1593644558": 77,
-   "879915134": 78,
-   "535777677": 79,
-   "507874739": 80,
-   "6469515422": 81,
-   "6759821374": 82,
-   "1085635249": 83,
-   "1668637683": 84,
-   "436672029": 85,
-   "6446452995": 86,
-   "6738043230": 87,
-   "6449349333": 88,
-   "6771319071": 89,
-   "6446901002": 90,
-   "1137352156": 91,
-   "1137509279": 92,
-   "1455000356": 93,
-   "6836876321": 94,
-   "1434401416": 95,
-   "6759283484": 96,
-   "681487514": 97,
-   "6575368341": 98,
-   "1459864736": 99,
-   "6670324846": 100
+   "868704084": 65,
+   "985746746": 66,
+   "324684580": 67,
+   "1178701124": 68,
+   "1514349620": 69,
+   "1593644558": 70,
+   "6469515422": 71,
+   "6590628973": 72,
+   "429047995": 73,
+   "1137352156": 74,
+   "1370293473": 75,
+   "535777677": 76,
+   "6801714627": 77,
+   "1667558506": 78,
+   "879915134": 79,
+   "1668637683": 80,
+   "1085635249": 81,
+   "6745820631": 82,
+   "1459864736": 83,
+   "375539359": 84,
+   "1217507712": 85,
+   "6827272675": 86,
+   "1315586892": 87,
+   "1559882070": 88,
+   "1261376385": 89,
+   "6752603715": 90,
+   "6803276000": 91,
+   "1528970623": 92,
+   "1199065602": 93,
+   "6785498162": 94,
+   "507874739": 95,
+   "436672029": 96,
+   "1137509279": 97,
+   "6759821374": 98,
+   "6738043230": 99,
+   "1545109647": 100
   },
   "top-paid": {
-   "6473904105": 1,
-   "6788161279": 2,
+   "6788161279": 1,
+   "6473904105": 2,
    "6747026274": 3,
    "932747118": 4,
-   "6769896967": 5,
-   "373493387": 6,
-   "916366645": 7,
-   "1643305332": 8,
-   "6839016973": 9,
-   "317809458": 10,
-   "6822194774": 11,
-   "6840914221": 12,
-   "618790117": 13,
-   "526746047": 14,
-   "6761265689": 15,
-   "1672085276": 16,
-   "686077611": 17,
-   "6763737180": 18,
-   "6760430781": 19,
-   "829581836": 20,
-   "586149216": 21,
-   "1488074449": 22,
-   "904237743": 23,
-   "1502036298": 24,
+   "686077611": 5,
+   "6822194774": 6,
+   "373493387": 7,
+   "526746047": 8,
+   "6769896967": 9,
+   "6839016973": 10,
+   "916366645": 11,
+   "618790117": 12,
+   "6763737180": 13,
+   "1643305332": 14,
+   "6825181273": 15,
+   "679454835": 16,
+   "6760430781": 17,
+   "1661419573": 18,
+   "6759859325": 19,
+   "327963391": 20,
+   "1621531549": 21,
+   "1527022381": 22,
+   "829581836": 23,
+   "1443085255": 24,
    "348094874": 25,
-   "1164801111": 26,
-   "6825181273": 27,
-   "1661419573": 28,
-   "1530464858": 29,
-   "6758236859": 30,
-   "6828347986": 31,
-   "388624839": 32,
-   "620227512": 33,
-   "6447090616": 34,
-   "1135991142": 35,
-   "6822738484": 36,
-   "860809977": 37,
-   "6443982747": 38,
-   "784265988": 39,
-   "1581140954": 40,
-   "794841332": 41,
-   "6755069557": 42,
-   "1099197658": 43,
-   "578665578": 44,
-   "338887882": 45,
-   "754105884": 46,
-   "6829855382": 47,
-   "6779987108": 48,
-   "6741474933": 49,
-   "1637438059": 50,
-   "1321932608": 51,
-   "491299921": 52,
-   "6826478625": 53,
-   "1561469931": 54,
-   "1261944766": 55,
-   "6739980793": 56,
-   "1668633999": 57,
-   "6821710782": 58,
-   "1553055273": 59,
-   "6759859325": 60,
-   "730873197": 61,
-   "1062745479": 62,
-   "518353984": 63,
-   "354818333": 64,
-   "6698876690": 65,
-   "6472762578": 66,
-   "435871950": 67,
-   "839529762": 68,
-   "1448966121": 69,
-   "1113002956": 70,
-   "1671475521": 71,
-   "1587778387": 72,
-   "1517914828": 73,
-   "1549608440": 74,
-   "1572877652": 75,
-   "1546911907": 76,
-   "1531068181": 77,
-   "1644533825": 78,
-   "1017354785": 79,
-   "1603239519": 80,
-   "6794829303": 81,
-   "6768623085": 82,
-   "545235730": 83,
-   "1561052311": 84,
-   "1139228394": 85,
-   "6832087760": 86,
-   "6811301816": 87,
-   "1015058095": 88,
-   "6747403348": 89,
-   "1535485326": 90,
-   "6840297438": 91,
-   "6835220272": 92,
-   "6829520007": 93,
-   "6829451324": 94,
-   "6826361199": 95,
-   "6804437734": 96,
-   "6757753606": 97,
-   "6749599497": 98,
-   "1128929468": 99,
-   "405835358": 100
+   "1502036298": 26,
+   "784265988": 27,
+   "317809458": 28,
+   "6758236859": 29,
+   "6828347986": 30,
+   "6840914221": 31,
+   "6761265689": 32,
+   "6821710782": 33,
+   "1553055273": 34,
+   "388624839": 35,
+   "1448966121": 36,
+   "6826361199": 37,
+   "405835358": 38,
+   "1672085276": 39,
+   "650812005": 40,
+   "892347083": 41,
+   "6829525653": 42,
+   "6759071028": 43,
+   "6809803939": 44,
+   "378503081": 45,
+   "498732510": 46,
+   "364876095": 47,
+   "963034692": 48,
+   "6816896250": 49,
+   "288054534": 50,
+   "1085978097": 51,
+   "1450650398": 52,
+   "6807886879": 53,
+   "6817070335": 54,
+   "335709058": 55,
+   "467923185": 56,
+   "289679295": 57,
+   "294631159": 58,
+   "321293183": 59,
+   "349630670": 60,
+   "6648776878": 61,
+   "1075301033": 62,
+   "314192799": 63,
+   "936694037": 64,
+   "307219387": 65,
+   "732245213": 66,
+   "1645489974": 67,
+   "6739179322": 68,
+   "1031040636": 69,
+   "6787450228": 70,
+   "1146991999": 71,
+   "6748374538": 72,
+   "6761010287": 73,
+   "6446802331": 74,
+   "1271283728": 75,
+   "6779939767": 76,
+   "6767614189": 77,
+   "6842850897": 78,
+   "6833418964": 79,
+   "6757088179": 80,
+   "6528674966": 81,
+   "1021162460": 82,
+   "586149216": 83,
+   "1488074449": 84,
+   "904237743": 85,
+   "1164801111": 86,
+   "1530464858": 87,
+   "620227512": 88,
+   "6447090616": 89,
+   "1135991142": 90,
+   "6822738484": 91,
+   "860809977": 92,
+   "6443982747": 93,
+   "1581140954": 94,
+   "794841332": 95,
+   "6755069557": 96,
+   "1099197658": 97,
+   "578665578": 98,
+   "338887882": 99
   }
  },
  "removed": [
@@ -3260,8 +3534,14 @@
    "name": "CameraPixels PRO",
    "date": "2026-12-10",
    "scope": "من كل المتاجر"
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "date": "2026-12-11",
+   "scope": "من كل المتاجر"
   }
  ],
- "runs": 9,
- "last_run": "2026-12-10"
+ "runs": 10,
+ "last_run": "2026-12-11"
 }
