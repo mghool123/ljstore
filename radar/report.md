@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-11
+# رادار الآب ستور — آخر فحص 2026-12-12
 
-- تطبيقات مراقبة: 481
+- تطبيقات مراقبة: 513
 - انحذفت اليوم: 0
-- ترند اليوم: 9
+- ترند اليوم: 7
 
 ## سجل المحذوفة
 
@@ -12,12 +12,10 @@
 
 ## ترند اليوم
 
-- Claude Duet by Anthropic — #11 بالمجانية
-- King Khalid Airport (RUH) Info — #15 بالمدفوعة
-- Contact Cleaner: Merge Dupes — #16 بالمدفوعة
-- Fongo World Edition — #19 بالمدفوعة
-- UnTrap for YouTube — #21 بالمدفوعة
-- Where Family: Family Locator — #22 بالمدفوعة
-- Badoo Premium — #23 بالمدفوعة
-- Browser and Documents Plus — #24 بالمدفوعة
-- CalliPro محترف الخط — #25 بالمدفوعة
+- thmanyah — #3 بالمجانية
+- Aiko — #13 بالمدفوعة
+- FORScan Lite - for Ford, Mazda — #14 بالمدفوعة
+- 5GMHz — #15 بالمدفوعة
+- Face Witness — #17 بالمدفوعة
+- My PlayHome Stores — #21 بالمدفوعة
+- SDR-Control Mobile — #22 بالمدفوعة
