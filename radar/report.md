@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-12
 
-- تطبيقات مراقبة: 513
+- تطبيقات مراقبة: 530
 - انحذفت اليوم: 0
-- ترند اليوم: 7
+- ترند اليوم: 8
 
 ## سجل المحذوفة
 
@@ -12,10 +12,11 @@
 
 ## ترند اليوم
 
-- thmanyah — #3 بالمجانية
-- Aiko — #13 بالمدفوعة
-- FORScan Lite - for Ford, Mazda — #14 بالمدفوعة
-- 5GMHz — #15 بالمدفوعة
-- Face Witness — #17 بالمدفوعة
-- My PlayHome Stores — #21 بالمدفوعة
-- SDR-Control Mobile — #22 بالمدفوعة
+- SkyView® — #11 بالمدفوعة
+- Pano Tuner – Chromatic Tuner — #14 بالمدفوعة
+- ArthroLearn 3D — #16 بالمدفوعة
+- OKNDrum: Optokinetic Drum — #17 بالمدفوعة
+- Smart Mouse & Keyboard: Mac/PC — #18 بالمدفوعة
+- SkySafari — #19 بالمدفوعة
+- MKV PiP Player — #20 بالمدفوعة
+- QR Code Studio — #21 بالمدفوعة
