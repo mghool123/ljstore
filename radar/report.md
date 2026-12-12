@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-12
+# رادار الآب ستور — آخر فحص 2026-12-13
 
-- تطبيقات مراقبة: 530
+- تطبيقات مراقبة: 561
 - انحذفت اليوم: 0
-- ترند اليوم: 8
+- ترند اليوم: 5
 
 ## سجل المحذوفة
 
@@ -12,11 +12,8 @@
 
 ## ترند اليوم
 
-- SkyView® — #11 بالمدفوعة
-- Pano Tuner – Chromatic Tuner — #14 بالمدفوعة
-- ArthroLearn 3D — #16 بالمدفوعة
-- OKNDrum: Optokinetic Drum — #17 بالمدفوعة
-- Smart Mouse & Keyboard: Mac/PC — #18 بالمدفوعة
-- SkySafari — #19 بالمدفوعة
-- MKV PiP Player — #20 بالمدفوعة
-- QR Code Studio — #21 بالمدفوعة
+- WhatsApp — #24 بالمجانية
+- Assyst - Tests and Exams — #9 بالمدفوعة
+- Satisfy: ASMR Fidget Toys — #14 بالمدفوعة
+- PhET Simulations — #24 بالمدفوعة
+- FL Studio Mobile — #25 بالمدفوعة
