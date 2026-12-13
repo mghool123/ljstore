@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-13
 
-- تطبيقات مراقبة: 561
+- تطبيقات مراقبة: 581
 - انحذفت اليوم: 0
-- ترند اليوم: 5
+- ترند اليوم: 7
 
 ## سجل المحذوفة
 
@@ -12,8 +12,10 @@
 
 ## ترند اليوم
 
-- WhatsApp — #24 بالمجانية
-- Assyst - Tests and Exams — #9 بالمدفوعة
-- Satisfy: ASMR Fidget Toys — #14 بالمدفوعة
-- PhET Simulations — #24 بالمدفوعة
-- FL Studio Mobile — #25 بالمدفوعة
+- Mister Battery — #10 بالمدفوعة
+- BatteryPro++ — #11 بالمدفوعة
+- Pocket Mac Lab — #17 بالمدفوعة
+- OBD Fusion — #20 بالمدفوعة
+- FORScan Lite - for Ford, Mazda — #23 بالمدفوعة
+- 5GMHz — #24 بالمدفوعة
+- AltoPaint: Oil & Watercolor — #25 بالمدفوعة
