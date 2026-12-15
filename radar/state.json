@@ -109,7 +109,7 @@
    "name": "Keeta - Food Delivery",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 11,
+   "best_rank": 9,
    "url": "https://apps.apple.com/sa/app/keeta-food-delivery/id1662451643"
   },
   "1620153149": {
@@ -151,7 +151,7 @@
    "name": "alinmapay | Your Daily Wallet",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 22,
+   "best_rank": 5,
    "url": "https://apps.apple.com/sa/app/alinmapay-your-daily-wallet/id1492900777"
   },
   "297606951": {
@@ -340,14 +340,14 @@
    "name": "WhatsApp Business",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 37,
+   "best_rank": 28,
    "url": "https://apps.apple.com/sa/app/whatsapp-business/id1386412985"
   },
   "1613539452": {
    "name": "Tawakkalna",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 27,
+   "best_rank": 26,
    "url": "https://apps.apple.com/sa/app/tawakkalna/id1613539452"
   },
   "535886823": {
@@ -465,7 +465,7 @@
   "6837371460": {
    "name": "Ome TV: FrameLab",
    "first_seen": "2026-12-06",
-   "missing": 11,
+   "missing": 12,
    "best_rank": 56,
    "url": "https://apps.apple.com/sa/app/ome-tv-framelab/id6837371460",
    "removed_on": "2026-12-08",
@@ -502,7 +502,7 @@
   "1636235979": {
    "name": "ReelShort - Stream Drama & TV",
    "first_seen": "2026-12-06",
-   "missing": 8,
+   "missing": 9,
    "best_rank": 49,
    "url": "https://apps.apple.com/sa/app/reelshort-stream-drama-tv/id1636235979",
    "removed_on": "2026-12-11",
@@ -617,7 +617,7 @@
    "name": "Alinma App - تطبيق الإنماء",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 70,
+   "best_rank": 13,
    "url": "https://apps.apple.com/sa/app/alinma-app-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D9%85%D8%A7%D8%A1/id1668637683"
   },
   "1527206418": {
@@ -747,11 +747,11 @@
    "url": "https://apps.apple.com/sa/app/procreate-pocket/id916366645"
   },
   "6822194774": {
-   "name": "TypeDraw",
+   "name": "TypeDraw: Your Notebook",
    "first_seen": "2026-12-06",
    "missing": 0,
    "best_rank": 6,
-   "url": "https://apps.apple.com/sa/app/typedraw/id6822194774"
+   "url": "https://apps.apple.com/sa/app/typedraw-your-notebook/id6822194774"
   },
   "364876095": {
    "name": "Jump Desktop (RDP, VNC, Fluid)",
@@ -904,7 +904,7 @@
    "name": "AstroShader",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 26,
+   "best_rank": 16,
    "url": "https://apps.apple.com/sa/app/astroshader/id6444631986"
   },
   "1672085276": {
@@ -946,7 +946,7 @@
    "name": "FE File Explorer - SMB & FTP",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 35,
+   "best_rank": 26,
    "url": "https://apps.apple.com/sa/app/fe-file-explorer-smb-ftp/id499470113"
   },
   "1352779074": {
@@ -974,7 +974,7 @@
    "name": "TeleGuard",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 39,
+   "best_rank": 38,
    "url": "https://apps.apple.com/sa/app/teleguard/id1505636751"
   },
   "6741474933": {
@@ -988,7 +988,7 @@
    "name": "Noir - Dark Mode for Safari",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 29,
+   "best_rank": 24,
    "url": "https://apps.apple.com/sa/app/noir-dark-mode-for-safari/id1581140954"
   },
   "6774532380": {
@@ -1065,7 +1065,7 @@
    "name": "Macro Lens",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 49,
+   "best_rank": 42,
    "url": "https://apps.apple.com/sa/app/macro-lens/id6450160206"
   },
   "6763616488": {
@@ -1325,7 +1325,7 @@
    "name": "Face Witness",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 13,
+   "best_rank": 11,
    "url": "https://apps.apple.com/sa/app/face-witness/id6822738484"
   },
   "754105884": {
@@ -1471,7 +1471,7 @@
    "name": "Webex",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 21,
+   "best_rank": 10,
    "url": "https://apps.apple.com/sa/app/webex/id833967564"
   },
   "6779910923": {
@@ -1499,7 +1499,7 @@
    "name": "NetShort - Popular Dramas & TV",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 97,
+   "best_rank": 67,
    "url": "https://apps.apple.com/sa/app/netshort-popular-dramas-tv/id6504849169"
   },
   "507874739": {
@@ -1730,7 +1730,7 @@
    "name": "Light Pollution Map",
    "first_seen": "2026-12-06",
    "missing": 0,
-   "best_rank": 21,
+   "best_rank": 12,
    "url": "https://apps.apple.com/sa/app/light-pollution-map/id1530464858"
   },
   "593206651": {
@@ -1842,7 +1842,7 @@
    "name": "BiliAAP",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 27,
+   "best_rank": 14,
    "url": "https://apps.apple.com/sa/app/biliaap/id6443982747"
   },
   "491299921": {
@@ -2290,7 +2290,7 @@
    "name": "Cleartune",
    "first_seen": "2026-12-07",
    "missing": 0,
-   "best_rank": 97,
+   "best_rank": 61,
    "url": "https://apps.apple.com/sa/app/cleartune/id286799607"
   },
   "330247123": {
@@ -2339,7 +2339,7 @@
    "name": "Streaks",
    "first_seen": "2026-12-08",
    "missing": 0,
-   "best_rank": 43,
+   "best_rank": 37,
    "url": "https://apps.apple.com/sa/app/streaks/id963034692"
   },
   "1126527207": {
@@ -2360,7 +2360,7 @@
    "name": "shift calendar pro",
    "first_seen": "2026-12-08",
    "missing": 0,
-   "best_rank": 47,
+   "best_rank": 32,
    "url": "https://apps.apple.com/sa/app/shift-calendar-pro/id410821142"
   },
   "357404131": {
@@ -2486,7 +2486,7 @@
    "name": "Sabbar: Leading Job App in KSA",
    "first_seen": "2026-12-08",
    "missing": 0,
-   "best_rank": 96,
+   "best_rank": 81,
    "url": "https://apps.apple.com/sa/app/sabbar-leading-job-app-in-ksa/id1449471472"
   },
   "308111628": {
@@ -2542,7 +2542,7 @@
    "name": "Blitzer.de PRO",
    "first_seen": "2026-12-08",
    "missing": 0,
-   "best_rank": 42,
+   "best_rank": 36,
    "url": "https://apps.apple.com/sa/app/blitzer-de-pro/id498732510"
   },
   "794829634": {
@@ -2661,7 +2661,7 @@
    "name": "enwan coffee | عنوان القهوة",
    "first_seen": "2026-12-10",
    "missing": 0,
-   "best_rank": 56,
+   "best_rank": 41,
    "url": "https://apps.apple.com/sa/app/enwan-coffee-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9/id6785498162"
   },
   "1459864736": {
@@ -3452,7 +3452,7 @@
    "name": "TV Remote+ for Smart TV",
    "first_seen": "2026-12-12",
    "missing": 0,
-   "best_rank": 59,
+   "best_rank": 53,
    "url": "https://apps.apple.com/sa/app/tv-remote-for-smart-tv/id6813986552"
   },
   "930734530": {
@@ -3718,7 +3718,7 @@
    "name": "muviTV",
    "first_seen": "2026-12-13",
    "missing": 0,
-   "best_rank": 38,
+   "best_rank": 31,
    "url": "https://apps.apple.com/sa/app/muvitv/id6804236910"
   },
   "1161312751": {
@@ -3746,7 +3746,7 @@
    "name": "imo-International Calls & Chat",
    "first_seen": "2026-12-13",
    "missing": 0,
-   "best_rank": 97,
+   "best_rank": 91,
    "url": "https://apps.apple.com/sa/app/imo-international-calls-chat/id336435697"
   },
   "1587330949": {
@@ -3886,7 +3886,7 @@
    "name": "Seconds Clock by Live Seconds",
    "first_seen": "2026-12-13",
    "missing": 0,
-   "best_rank": 66,
+   "best_rank": 51,
    "url": "https://apps.apple.com/sa/app/seconds-clock-by-live-seconds/id6779098109"
   },
   "697942581": {
@@ -4012,7 +4012,7 @@
    "name": "Color Quran Tafsil Al Maudu'i",
    "first_seen": "2026-12-13",
    "missing": 0,
-   "best_rank": 84,
+   "best_rank": 50,
    "url": "https://apps.apple.com/sa/app/color-quran-tafsil-al-maudui/id6479580467"
   },
   "947008844": {
@@ -4103,14 +4103,14 @@
    "name": "Face & Body Photo editor",
    "first_seen": "2026-12-14",
    "missing": 0,
-   "best_rank": 50,
+   "best_rank": 40,
    "url": "https://apps.apple.com/sa/app/face-body-photo-editor/id414469628"
   },
   "334278376": {
    "name": "Prepware Private Pilot Test",
    "first_seen": "2026-12-14",
    "missing": 0,
-   "best_rank": 51,
+   "best_rank": 41,
    "url": "https://apps.apple.com/sa/app/prepware-private-pilot-test/id334278376"
   },
   "951251308": {
@@ -4294,211 +4294,562 @@
    "missing": 0,
    "best_rank": 79,
    "url": "https://apps.apple.com/sa/app/first-words-christmas/id342540962"
+  },
+  "1664435903": {
+   "name": "Sukuk | صكوك",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 57,
+   "url": "https://apps.apple.com/sa/app/sukuk-%D8%B5%D9%83%D9%88%D9%83/id1664435903"
+  },
+  "6771205445": {
+   "name": "Talksy Chat",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 64,
+   "url": "https://apps.apple.com/sa/app/talksy-chat/id6771205445"
+  },
+  "6778934258": {
+   "name": "Growth: NIEPD",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 77,
+   "url": "https://apps.apple.com/sa/app/growth-niepd/id6778934258"
+  },
+  "6742437138": {
+   "name": "Yammak - يمك",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 94,
+   "url": "https://apps.apple.com/sa/app/yammak-%D9%8A%D9%85%D9%83/id6742437138"
+  },
+  "1450112721": {
+   "name": "Taibah University",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 99,
+   "url": "https://apps.apple.com/sa/app/taibah-university/id1450112721"
+  },
+  "6823670683": {
+   "name": "SO App - سوالف",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 100,
+   "url": "https://apps.apple.com/sa/app/so-app-%D8%B3%D9%88%D8%A7%D9%84%D9%81/id6823670683"
+  },
+  "6840800230": {
+   "name": "EchoScribe: Echo Reports",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 8,
+   "url": "https://apps.apple.com/sa/app/echoscribe-echo-reports/id6840800230"
+  },
+  "691121579": {
+   "name": "AdBlock",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 13,
+   "url": "https://apps.apple.com/sa/app/adblock/id691121579"
+  },
+  "1661526326": {
+   "name": "PediaTools",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 27,
+   "url": "https://apps.apple.com/sa/app/pediatools/id1661526326"
+  },
+  "380090605": {
+   "name": "Let's create! Pottery HD",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 39,
+   "url": "https://apps.apple.com/sa/app/lets-create-pottery-hd/id380090605"
+  },
+  "530829008": {
+   "name": "Speedometer 55 Pro. GPS kit.",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 59,
+   "url": "https://apps.apple.com/sa/app/speedometer-55-pro-gps-kit/id530829008"
+  },
+  "650008859": {
+   "name": "iLocation+: Here!",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 60,
+   "url": "https://apps.apple.com/sa/app/ilocation-here/id650008859"
+  },
+  "596026805": {
+   "name": "PhotoPills",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 62,
+   "url": "https://apps.apple.com/sa/app/photopills/id596026805"
+  },
+  "328171605": {
+   "name": "Notam Helper",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 63,
+   "url": "https://apps.apple.com/sa/app/notam-helper/id328171605"
+  },
+  "558160040": {
+   "name": "vMEyeCloud",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 64,
+   "url": "https://apps.apple.com/sa/app/vmeyecloud/id558160040"
+  },
+  "1672917469": {
+   "name": "Video Compress - Clean Storage",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 65,
+   "url": "https://apps.apple.com/sa/app/video-compress-clean-storage/id1672917469"
+  },
+  "1507600453": {
+   "name": "الأذكار حصن المسلم",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 66,
+   "url": "https://apps.apple.com/sa/app/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1-%D8%AD%D8%B5%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85/id1507600453"
+  },
+  "522468643": {
+   "name": "Learner's Dictionary - English",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 67,
+   "url": "https://apps.apple.com/sa/app/learners-dictionary-english/id522468643"
+  },
+  "1046592104": {
+   "name": "Pipedata-Plus",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 68,
+   "url": "https://apps.apple.com/sa/app/pipedata-plus/id1046592104"
+  },
+  "465810912": {
+   "name": "Calculator HD+ Pro",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 70,
+   "url": "https://apps.apple.com/sa/app/calculator-hd-pro/id465810912"
+  },
+  "6743057595": {
+   "name": "Prayer Times Qibla Compass Pro",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 71,
+   "url": "https://apps.apple.com/sa/app/prayer-times-qibla-compass-pro/id6743057595"
+  },
+  "463295925": {
+   "name": "Official DVSA Theory Test Kit",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 72,
+   "url": "https://apps.apple.com/sa/app/official-dvsa-theory-test-kit/id463295925"
+  },
+  "1585702412": {
+   "name": "Vidimote for Safari",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 73,
+   "url": "https://apps.apple.com/sa/app/vidimote-for-safari/id1585702412"
+  },
+  "575922690": {
+   "name": "Adrian James: Bootcamp",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 74,
+   "url": "https://apps.apple.com/sa/app/adrian-james-bootcamp/id575922690"
+  },
+  "520231936": {
+   "name": "eDrawings",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 75,
+   "url": "https://apps.apple.com/sa/app/edrawings/id520231936"
+  },
+  "1449584007": {
+   "name": "Koala Sampler • Beat Maker",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 76,
+   "url": "https://apps.apple.com/sa/app/koala-sampler-beat-maker/id1449584007"
+  },
+  "376302649": {
+   "name": "Animated Knots by Grog",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 77,
+   "url": "https://apps.apple.com/sa/app/animated-knots-by-grog/id376302649"
+  },
+  "1078705809": {
+   "name": "I Dig It Remastered",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 78,
+   "url": "https://apps.apple.com/sa/app/i-dig-it-remastered/id1078705809"
+  },
+  "6450112388": {
+   "name": "192.168.0.1 Admin",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 79,
+   "url": "https://apps.apple.com/sa/app/192-168-0-1-admin/id6450112388"
+  },
+  "1668516167": {
+   "name": "Control Panel for Twitter",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 80,
+   "url": "https://apps.apple.com/sa/app/control-panel-for-twitter/id1668516167"
+  },
+  "1461710896": {
+   "name": "WatchAnything - watch faces",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 81,
+   "url": "https://apps.apple.com/sa/app/watchanything-watch-faces/id1461710896"
+  },
+  "6760953549": {
+   "name": "MineralMap",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 82,
+   "url": "https://apps.apple.com/sa/app/mineralmap/id6760953549"
+  },
+  "6738967033": {
+   "name": "CineTemp",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 83,
+   "url": "https://apps.apple.com/sa/app/cinetemp/id6738967033"
+  },
+  "1318832552": {
+   "name": "Code Runner Pro: CPR Timer",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 84,
+   "url": "https://apps.apple.com/sa/app/code-runner-pro-cpr-timer/id1318832552"
+  },
+  "898876435": {
+   "name": "Planit Pro: Photo Planner",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 85,
+   "url": "https://apps.apple.com/sa/app/planit-pro-photo-planner/id898876435"
+  },
+  "1492306284": {
+   "name": "Inspiration Maps VPP",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 86,
+   "url": "https://apps.apple.com/sa/app/inspiration-maps-vpp/id1492306284"
+  },
+  "1524716004": {
+   "name": "RapidASCVD: PREVENT ASCVD Risk",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 87,
+   "url": "https://apps.apple.com/sa/app/rapidascvd-prevent-ascvd-risk/id1524716004"
+  },
+  "860024390": {
+   "name": "Story Planner for Writers",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 88,
+   "url": "https://apps.apple.com/sa/app/story-planner-for-writers/id860024390"
+  },
+  "6754292117": {
+   "name": "TropoDX",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 89,
+   "url": "https://apps.apple.com/sa/app/tropodx/id6754292117"
+  },
+  "6781317650": {
+   "name": "نظام الطيبات : ضياء الصحي",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 90,
+   "url": "https://apps.apple.com/sa/app/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A7%D8%AA-%D8%B6%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A/id6781317650"
+  },
+  "6777988199": {
+   "name": "EM Triage",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 91,
+   "url": "https://apps.apple.com/sa/app/em-triage/id6777988199"
+  },
+  "1629352527": {
+   "name": "Scrcpy Remote",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 92,
+   "url": "https://apps.apple.com/sa/app/scrcpy-remote/id1629352527"
+  },
+  "6502667203": {
+   "name": "Crios: Network IP Port Scanner",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 93,
+   "url": "https://apps.apple.com/sa/app/crios-network-ip-port-scanner/id6502667203"
+  },
+  "6814971826": {
+   "name": "SharpStop Depth of Field Calc",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 94,
+   "url": "https://apps.apple.com/sa/app/sharpstop-depth-of-field-calc/id6814971826"
+  },
+  "6450967410": {
+   "name": "Valence 3D",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 95,
+   "url": "https://apps.apple.com/sa/app/valence-3d/id6450967410"
+  },
+  "1575016601": {
+   "name": "Handy Surveying",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 96,
+   "url": "https://apps.apple.com/sa/app/handy-surveying/id1575016601"
+  },
+  "6843737160": {
+   "name": "ColorSay: Color & Learn Words",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 97,
+   "url": "https://apps.apple.com/sa/app/colorsay-color-learn-words/id6843737160"
+  },
+  "6840616049": {
+   "name": "Smart GoStream",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 98,
+   "url": "https://apps.apple.com/sa/app/smart-gostream/id6840616049"
+  },
+  "6819290590": {
+   "name": "Glimli – Night Light",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 99,
+   "url": "https://apps.apple.com/sa/app/glimli-night-light/id6819290590"
+  },
+  "6803552143": {
+   "name": "Adless: DNS Ad Blocker",
+   "first_seen": "2026-12-15",
+   "missing": 0,
+   "best_rank": 100,
+   "url": "https://apps.apple.com/sa/app/adless-dns-ad-blocker/id6803552143"
   }
  },
  "last_charts": {
   "top-free": {
-   "6760173601": 1,
-   "1641486558": 2,
+   "1641486558": 1,
+   "6760173601": 2,
    "6477489729": 3,
    "6473753684": 4,
-   "6463204586": 5,
-   "6448311069": 6,
-   "1484296272": 7,
-   "6803276000": 8,
-   "6754709202": 9,
-   "1482746718": 10,
-   "1662451643": 11,
+   "1492900777": 5,
+   "6463204586": 6,
+   "6448311069": 7,
+   "1484296272": 8,
+   "1662451643": 9,
+   "833967564": 10,
+   "6754709202": 11,
    "1048518592": 12,
-   "686449807": 13,
-   "1620153149": 14,
-   "6802289202": 15,
-   "6809328945": 16,
-   "1500855883": 17,
-   "284815942": 18,
-   "6458546150": 19,
-   "1004966456": 20,
-   "1269038866": 21,
-   "585027354": 22,
-   "1459266578": 23,
-   "808807355": 24,
-   "1598909871": 25,
-   "6448463619": 26,
-   "1613539452": 27,
-   "1533512531": 28,
-   "6443902847": 29,
+   "1668637683": 13,
+   "1482746718": 14,
+   "686449807": 15,
+   "284815942": 16,
+   "6809328945": 17,
+   "1500855883": 18,
+   "1004966456": 19,
+   "1620153149": 20,
+   "1598909871": 21,
+   "6458546150": 22,
+   "808807355": 23,
+   "310633997": 24,
+   "1459266578": 25,
+   "1613539452": 26,
+   "422689480": 27,
+   "1386412985": 28,
+   "585027354": 29,
    "1528022364": 30,
-   "1524792474": 31,
+   "6804236910": 31,
    "1113153706": 32,
-   "297606951": 33,
-   "535886823": 34,
-   "422689480": 35,
-   "6477774492": 36,
-   "596011949": 37,
-   "6804236910": 38,
-   "1462286908": 39,
-   "524362642": 40,
-   "333903271": 41,
-   "6468667896": 42,
+   "6448463619": 33,
+   "1269038866": 34,
+   "1533512531": 35,
+   "535886823": 36,
+   "1462286908": 37,
+   "6803276000": 38,
+   "1524792474": 39,
+   "835599320": 40,
+   "6785498162": 41,
+   "389801252": 42,
    "6467094116": 43,
-   "878577184": 44,
-   "1010631459": 45,
-   "833967564": 46,
-   "503451073": 47,
-   "1386412985": 48,
-   "662557215": 49,
-   "6837883595": 50,
-   "669495038": 51,
-   "1641107226": 52,
-   "494312967": 53,
-   "546505307": 54,
-   "6811765383": 55,
-   "6785498162": 56,
-   "1472508112": 57,
-   "868704084": 58,
-   "310633997": 59,
-   "389801252": 60,
-   "6746764325": 61,
-   "6739617555": 62,
-   "6745820631": 63,
-   "6740909540": 64,
-   "6786701577": 65,
-   "507874739": 66,
-   "368677368": 67,
-   "6759821374": 68,
-   "1370293473": 69,
-   "1668637683": 70,
-   "1545109647": 71,
-   "436672029": 72,
-   "535777677": 73,
-   "6449349333": 74,
-   "1528970623": 75,
-   "1434401416": 76,
-   "429047995": 77,
-   "1667558506": 78,
-   "985746746": 79,
-   "6469515422": 80,
-   "6514312894": 81,
-   "1490487307": 82,
-   "324684580": 83,
-   "6740768613": 84,
-   "284882215": 85,
-   "6590628973": 86,
+   "596011949": 44,
+   "297606951": 45,
+   "6443902847": 46,
+   "333903271": 47,
+   "447188370": 48,
+   "6837883595": 49,
+   "1472508112": 50,
+   "544007664": 51,
+   "494312967": 52,
+   "878577184": 53,
+   "6477774492": 54,
+   "524362642": 55,
+   "6590628973": 56,
+   "1664435903": 57,
+   "662557215": 58,
+   "6468667896": 59,
+   "1010631459": 60,
+   "284882215": 61,
+   "503451073": 62,
+   "6811765383": 63,
+   "6771205445": 64,
+   "1370293473": 65,
+   "868704084": 66,
+   "6504849169": 67,
+   "507874739": 68,
+   "546505307": 69,
+   "1528970623": 70,
+   "6740909540": 71,
+   "1641107226": 72,
+   "669495038": 73,
+   "368677368": 74,
+   "429047995": 75,
+   "1593644558": 76,
+   "6778934258": 77,
+   "6759821374": 78,
+   "535777677": 79,
+   "1667558506": 80,
+   "1449471472": 81,
+   "6745820631": 82,
+   "1585778338": 83,
+   "436672029": 84,
+   "6786701577": 85,
+   "985746746": 86,
    "6446452995": 87,
-   "1593644558": 88,
-   "6446901002": 89,
-   "1585778338": 90,
-   "835599320": 91,
-   "1085635249": 92,
-   "447188370": 93,
-   "6810800576": 94,
-   "1178701124": 95,
-   "1449471472": 96,
-   "1161312751": 97,
-   "6759283484": 98,
-   "6670430706": 99,
-   "1527206418": 100
+   "6469515422": 88,
+   "1490487307": 89,
+   "879915134": 90,
+   "336435697": 91,
+   "1545109647": 92,
+   "375539359": 93,
+   "6742437138": 94,
+   "324684580": 95,
+   "983156458": 96,
+   "6759283484": 97,
+   "6670324846": 98,
+   "1450112721": 99,
+   "6823670683": 100
   },
   "top-paid": {
    "6473904105": 1,
    "6788161279": 2,
-   "932747118": 3,
-   "526746047": 4,
+   "526746047": 3,
+   "754105884": 4,
    "373493387": 5,
-   "754105884": 6,
-   "6747026274": 7,
-   "6828347986": 8,
+   "932747118": 6,
+   "618790117": 7,
+   "6840800230": 8,
    "578665578": 9,
-   "618790117": 10,
-   "650812005": 11,
-   "916366645": 12,
-   "403684733": 13,
-   "6822194774": 14,
-   "6738342400": 15,
-   "841875549": 16,
-   "6798306149": 17,
-   "1661419573": 18,
-   "6763737180": 19,
-   "6826478625": 20,
-   "1502036298": 21,
-   "348094874": 22,
-   "650684932": 23,
-   "892347083": 24,
-   "683942610": 25,
-   "1530464858": 26,
-   "405835358": 27,
-   "620227512": 28,
-   "335862325": 29,
-   "1073560208": 30,
-   "1549048398": 31,
-   "1551539091": 32,
-   "6470271115": 33,
-   "6796812125": 34,
-   "6769896967": 35,
-   "1643305332": 36,
-   "364876095": 37,
-   "1126527207": 38,
-   "1531291914": 39,
-   "784265988": 40,
-   "1505636751": 41,
-   "335709058": 42,
-   "904237743": 43,
-   "1581140954": 44,
-   "1261944766": 45,
-   "6779523577": 46,
-   "410821142": 47,
-   "6760141471": 48,
-   "6450160206": 49,
-   "414469628": 50,
-   "334278376": 51,
-   "951251308": 52,
-   "680502514": 53,
-   "708869281": 54,
-   "861605898": 55,
-   "884153085": 56,
-   "1590622755": 57,
-   "525299323": 58,
-   "1608949422": 59,
-   "1456081350": 60,
-   "1586762439": 61,
-   "385104649": 62,
-   "1072158444": 63,
-   "6474423599": 64,
-   "1471763700": 65,
-   "6749862204": 66,
-   "1396913168": 67,
-   "1455928040": 68,
-   "6747655400": 69,
-   "6444574623": 70,
-   "1508130805": 71,
-   "6760758208": 72,
-   "880626868": 73,
-   "6746694144": 74,
-   "6846200110": 75,
-   "6837183574": 76,
-   "6756503877": 77,
-   "6449557935": 78,
-   "342540962": 79,
-   "1587330949": 80,
-   "686077611": 81,
-   "6821710782": 82,
-   "6777342711": 83,
-   "679454835": 84,
-   "6809803939": 85,
-   "6825181273": 86,
-   "6444631986": 87,
-   "388624839": 88,
-   "404990064": 89,
-   "1135991142": 90,
-   "432850619": 91,
-   "439628153": 92,
-   "6819150080": 93,
-   "6805177511": 94,
-   "6760430781": 95,
-   "6759071028": 96,
-   "6811602127": 97,
-   "1095280287": 98,
-   "294631159": 99
+   "6822194774": 10,
+   "6822738484": 11,
+   "1530464858": 12,
+   "691121579": 13,
+   "6443982747": 14,
+   "6828347986": 15,
+   "6444631986": 16,
+   "403684733": 17,
+   "364876095": 18,
+   "1643305332": 19,
+   "1661419573": 20,
+   "686077611": 21,
+   "405835358": 22,
+   "904237743": 23,
+   "1581140954": 24,
+   "1672085276": 25,
+   "499470113": 26,
+   "1661526326": 27,
+   "6747026274": 28,
+   "916366645": 29,
+   "892347083": 30,
+   "1134126831": 31,
+   "410821142": 32,
+   "683942610": 33,
+   "6769896967": 34,
+   "1126527207": 35,
+   "498732510": 36,
+   "963034692": 37,
+   "1505636751": 38,
+   "380090605": 39,
+   "414469628": 40,
+   "334278376": 41,
+   "6450160206": 42,
+   "679454835": 43,
+   "6809803939": 44,
+   "439628153": 45,
+   "6760430781": 46,
+   "1095280287": 47,
+   "6447090616": 48,
+   "922188121": 49,
+   "6479580467": 50,
+   "6779098109": 51,
+   "6826361199": 52,
+   "6813986552": 53,
+   "1062745479": 54,
+   "1561469931": 55,
+   "6739980793": 56,
+   "308111628": 57,
+   "432883320": 58,
+   "530829008": 59,
+   "650008859": 60,
+   "286799607": 61,
+   "596026805": 62,
+   "328171605": 63,
+   "558160040": 64,
+   "1672917469": 65,
+   "1507600453": 66,
+   "522468643": 67,
+   "1046592104": 68,
+   "1352779074": 69,
+   "465810912": 70,
+   "6743057595": 71,
+   "463295925": 72,
+   "1585702412": 73,
+   "575922690": 74,
+   "520231936": 75,
+   "1449584007": 76,
+   "376302649": 77,
+   "1078705809": 78,
+   "6450112388": 79,
+   "1668516167": 80,
+   "1461710896": 81,
+   "6760953549": 82,
+   "6738967033": 83,
+   "1318832552": 84,
+   "898876435": 85,
+   "1492306284": 86,
+   "1524716004": 87,
+   "860024390": 88,
+   "6754292117": 89,
+   "6781317650": 90,
+   "6777988199": 91,
+   "1629352527": 92,
+   "6502667203": 93,
+   "6814971826": 94,
+   "6450967410": 95,
+   "1575016601": 96,
+   "6843737160": 97,
+   "6840616049": 98,
+   "6819290590": 99,
+   "6803552143": 100
   }
  },
  "removed": [
@@ -4521,6 +4872,6 @@
    "scope": "من كل المتاجر"
   }
  ],
- "runs": 16,
- "last_run": "2026-12-14"
+ "runs": 17,
+ "last_run": "2026-12-15"
 }
