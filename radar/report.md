@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-15
 
-- تطبيقات مراقبة: 663
+- تطبيقات مراقبة: 671
 - انحذفت اليوم: 0
-- ترند اليوم: 11
+- ترند اليوم: 9
 
 ## سجل المحذوفة
 
@@ -12,14 +12,12 @@
 
 ## ترند اليوم
 
-- alinmapay | Your Daily Wallet — #5 بالمجانية
-- Webex — #10 بالمجانية
-- Alinma App - تطبيق الإنماء — #13 بالمجانية
-- WhatsApp — #24 بالمجانية
-- EchoScribe: Echo Reports — #8 بالمدفوعة
-- Face Witness — #11 بالمدفوعة
-- AdBlock — #13 بالمدفوعة
-- BiliAAP — #14 بالمدفوعة
-- AstroShader — #16 بالمدفوعة
-- Salatuk - صلاتك — #21 بالمدفوعة
-- Aiko — #25 بالمدفوعة
+- Anesthesia Considerations — #8 بالمدفوعة
+- سلم الرواتب برو - موعد الرواتب — #15 بالمدفوعة
+- HTML to App — #16 بالمدفوعة
+- Atomic Hangman Jr — #19 بالمدفوعة
+- Game Booster 4x — #21 بالمدفوعة
+- DrugDoses — #22 بالمدفوعة
+- BusyCal: Calendar & Tasks — #23 بالمدفوعة
+- IPTV ATLAS: Player & Guide — #24 بالمدفوعة
+- A320 Cockpit — #25 بالمدفوعة
