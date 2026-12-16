@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-16
+# رادار الآب ستور — آخر فحص 2026-12-17
 
-- تطبيقات مراقبة: 726
+- تطبيقات مراقبة: 737
 - انحذفت اليوم: 0
-- ترند اليوم: 7
+- ترند اليوم: 8
 
 ## سجل المحذوفة
 
@@ -12,10 +12,11 @@
 
 ## ترند اليوم
 
-- Wafi World — #6 بالمجانية
-- Aircraft Status — #9 بالمدفوعة
-- Rarevision VHS: Retro Cam — #16 بالمدفوعة
-- JB4 Mobile — #19 بالمدفوعة
-- BusyCal: Calendar & Tasks — #20 بالمدفوعة
-- FORScan Lite - for Ford, Mazda — #22 بالمدفوعة
-- TeleGuard — #23 بالمدفوعة
+- كنبة Kanaba — #9 بالمدفوعة
+- CamScanner + | PDF Scanner — #11 بالمدفوعة
+- Whisper Notes - Speech to Text — #12 بالمدفوعة
+- Color Quran Tafsil Al Maudu'i — #13 بالمدفوعة
+- BerryFilm - Korean Style Cam — #15 بالمدفوعة
+- Aiko — #19 بالمدفوعة
+- Light Pollution Map — #21 بالمدفوعة
+- atvTools — #22 بالمدفوعة
