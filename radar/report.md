@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-16
 
-- تطبيقات مراقبة: 716
+- تطبيقات مراقبة: 726
 - انحذفت اليوم: 0
-- ترند اليوم: 9
+- ترند اليوم: 7
 
 ## سجل المحذوفة
 
@@ -12,12 +12,10 @@
 
 ## ترند اليوم
 
-- Worst Class Ever — #7 بالمدفوعة
-- ProCamera. Raw+ Manual Camera — #10 بالمدفوعة
-- Crios: Network IP Port Scanner — #14 بالمدفوعة
-- LiveATC Air Radio — #15 بالمدفوعة
-- WristShorts for YouTube — #16 بالمدفوعة
-- Change Video Speed for Safari — #17 بالمدفوعة
-- Tasbeeh & Dhikr Counter — #18 بالمدفوعة
-- Home E Smart Home — #19 بالمدفوعة
-- Ad Blocker: Block Pop-ups — #20 بالمدفوعة
+- Wafi World — #6 بالمجانية
+- Aircraft Status — #9 بالمدفوعة
+- Rarevision VHS: Retro Cam — #16 بالمدفوعة
+- JB4 Mobile — #19 بالمدفوعة
+- BusyCal: Calendar & Tasks — #20 بالمدفوعة
+- FORScan Lite - for Ford, Mazda — #22 بالمدفوعة
+- TeleGuard — #23 بالمدفوعة
