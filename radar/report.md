@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-15
+# رادار الآب ستور — آخر فحص 2026-12-16
 
-- تطبيقات مراقبة: 671
+- تطبيقات مراقبة: 702
 - انحذفت اليوم: 0
-- ترند اليوم: 9
+- ترند اليوم: 8
 
 ## سجل المحذوفة
 
@@ -12,12 +12,11 @@
 
 ## ترند اليوم
 
-- Anesthesia Considerations — #8 بالمدفوعة
-- سلم الرواتب برو - موعد الرواتب — #15 بالمدفوعة
-- HTML to App — #16 بالمدفوعة
-- Atomic Hangman Jr — #19 بالمدفوعة
-- Game Booster 4x — #21 بالمدفوعة
-- DrugDoses — #22 بالمدفوعة
-- BusyCal: Calendar & Tasks — #23 بالمدفوعة
-- IPTV ATLAS: Player & Guide — #24 بالمدفوعة
-- A320 Cockpit — #25 بالمدفوعة
+- FUND | صندوق — #6 بالمدفوعة
+- Prepware Private Pilot Test — #16 بالمدفوعة
+- Neighbor Or Not — #18 بالمدفوعة
+- Prepware Remote Pilot UAS — #19 بالمدفوعة
+- Assalatu Noor - الصلاة نور — #21 بالمدفوعة
+- Pedi STAT — #22 بالمدفوعة
+- Pythonista 3 — #23 بالمدفوعة
+- Rhythm Sight Reading Trainer — #24 بالمدفوعة
