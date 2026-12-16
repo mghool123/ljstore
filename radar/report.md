@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-16
 
-- تطبيقات مراقبة: 702
+- تطبيقات مراقبة: 716
 - انحذفت اليوم: 0
-- ترند اليوم: 8
+- ترند اليوم: 9
 
 ## سجل المحذوفة
 
@@ -12,11 +12,12 @@
 
 ## ترند اليوم
 
-- FUND | صندوق — #6 بالمدفوعة
-- Prepware Private Pilot Test — #16 بالمدفوعة
-- Neighbor Or Not — #18 بالمدفوعة
-- Prepware Remote Pilot UAS — #19 بالمدفوعة
-- Assalatu Noor - الصلاة نور — #21 بالمدفوعة
-- Pedi STAT — #22 بالمدفوعة
-- Pythonista 3 — #23 بالمدفوعة
-- Rhythm Sight Reading Trainer — #24 بالمدفوعة
+- Worst Class Ever — #7 بالمدفوعة
+- ProCamera. Raw+ Manual Camera — #10 بالمدفوعة
+- Crios: Network IP Port Scanner — #14 بالمدفوعة
+- LiveATC Air Radio — #15 بالمدفوعة
+- WristShorts for YouTube — #16 بالمدفوعة
+- Change Video Speed for Safari — #17 بالمدفوعة
+- Tasbeeh & Dhikr Counter — #18 بالمدفوعة
+- Home E Smart Home — #19 بالمدفوعة
+- Ad Blocker: Block Pop-ups — #20 بالمدفوعة
