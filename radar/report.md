@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-17
 
-- تطبيقات مراقبة: 751
+- تطبيقات مراقبة: 762
 - انحذفت اليوم: 0
-- ترند اليوم: 13
+- ترند اليوم: 12
 
 ## سجل المحذوفة
 
@@ -12,16 +12,15 @@
 
 ## ترند اليوم
 
-- SPICE - Live a Little — #4 بالمجانية
-- FlickReels - AI Story & Drama — #11 بالمجانية
-- Prepware Remote Pilot UAS — #8 بالمدفوعة
-- Pediatric Blood Pressure Guide — #10 بالمدفوعة
-- CalliPro محترف الخط — #12 بالمدفوعة
-- Streaks — #13 بالمدفوعة
-- Due - Reminders & Timers — #14 بالمدفوعة
-- LumaFusion — #15 بالمدفوعة
-- Solar Walk 2: Solar System Sim — #16 بالمدفوعة
-- ShapeBuilder Preschool Puzzles — #17 بالمدفوعة
-- Silk 2 – Generative Art — #18 بالمدفوعة
-- Double browser Pro 2 in 1 — #19 بالمدفوعة
-- Ship Bell Sounds — #20 بالمدفوعة
+- Balady+ — #19 بالمجانية
+- thmanyah — #23 بالمجانية
+- Aiko — #4 بالمدفوعة
+- TypeDraw: Your Notebook — #11 بالمدفوعة
+- تحدي التعافي من الإدمان — #14 بالمدفوعة
+- Numberblocks: Hide and Seek — #16 بالمدفوعة
+- Tampermonkey — #20 بالمدفوعة
+- Chord Lab: Chord Synth — #21 بالمدفوعة
+- Pedi STAT — #22 بالمدفوعة
+- Video Compress - Clean Storage — #23 بالمدفوعة
+- Threema. The Secure Messenger — #24 بالمدفوعة
+- Teach Your Monster to Read — #25 بالمدفوعة
