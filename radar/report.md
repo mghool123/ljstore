@@ -1,6 +1,6 @@
-# رادار الآب ستور — آخر فحص 2026-12-17
+# رادار الآب ستور — آخر فحص 2026-12-18
 
-- تطبيقات مراقبة: 762
+- تطبيقات مراقبة: 781
 - انحذفت اليوم: 0
 - ترند اليوم: 12
 
@@ -12,15 +12,15 @@
 
 ## ترند اليوم
 
-- Balady+ — #19 بالمجانية
-- thmanyah — #23 بالمجانية
-- Aiko — #4 بالمدفوعة
-- TypeDraw: Your Notebook — #11 بالمدفوعة
-- تحدي التعافي من الإدمان — #14 بالمدفوعة
-- Numberblocks: Hide and Seek — #16 بالمدفوعة
-- Tampermonkey — #20 بالمدفوعة
-- Chord Lab: Chord Synth — #21 بالمدفوعة
-- Pedi STAT — #22 بالمدفوعة
-- Video Compress - Clean Storage — #23 بالمدفوعة
-- Threema. The Secure Messenger — #24 بالمدفوعة
-- Teach Your Monster to Read — #25 بالمدفوعة
+- تنزيلات - Tanzilat — #19 بالمجانية
+- Velly Live — #23 بالمجانية
+- Cute CUT Pro - Video Editor — #6 بالمدفوعة
+- القاعدة النورانية — #13 بالمدفوعة
+- AstroShader — #16 بالمدفوعة
+- Face Witness — #17 بالمدفوعة
+- ICU Trials by ClinCalc — #18 بالمدفوعة
+- صحيح البخاري و مسلم — #19 بالمدفوعة
+- Fold Counter: Hinge Tracker — #20 بالمدفوعة
+- background remover | png maker — #21 بالمدفوعة
+- NetSpeed - Dynamic Island Live — #22 بالمدفوعة
+- Tiny Computers — #25 بالمدفوعة
