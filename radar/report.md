@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-19
 
-- تطبيقات مراقبة: 822
+- تطبيقات مراقبة: 832
 - انحذفت اليوم: 0
-- ترند اليوم: 12
+- ترند اليوم: 7
 
 ## سجل المحذوفة
 
@@ -12,15 +12,10 @@
 
 ## ترند اليوم
 
-- Walk & Earn + — #5 بالمجانية
-- Velly Live — #22 بالمجانية
-- Network Analyzer Pro: IP Tools — #3 بالمدفوعة
-- Machine Party — #7 بالمدفوعة
-- Neighbor Or Not — #17 بالمدفوعة
-- Assalatu Noor - الصلاة نور — #18 بالمدفوعة
-- SkyView® — #19 بالمدفوعة
-- UnTrap for YouTube — #20 بالمدفوعة
-- SkySafari — #22 بالمدفوعة
-- Any Text · Widgets — #23 بالمدفوعة
-- Essential Anatomy 5 — #24 بالمدفوعة
-- + معجم المرادفات الأضداد — #25 بالمدفوعة
+- LumaFusion — #10 بالمدفوعة
+- FUND | صندوق — #16 بالمدفوعة
+- twinme+ private messenger — #17 بالمدفوعة
+- 5GMHz — #19 بالمدفوعة
+- Tampermonkey — #21 بالمدفوعة
+- Pano Tuner – Chromatic Tuner — #23 بالمدفوعة
+- Streaks — #24 بالمدفوعة
