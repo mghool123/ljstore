@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-19
+# رادار الآب ستور — آخر فحص 2026-12-20
 
-- تطبيقات مراقبة: 832
+- تطبيقات مراقبة: 850
 - انحذفت اليوم: 0
-- ترند اليوم: 7
+- ترند اليوم: 15
 
 ## سجل المحذوفة
 
@@ -12,10 +12,18 @@
 
 ## ترند اليوم
 
-- LumaFusion — #10 بالمدفوعة
-- FUND | صندوق — #16 بالمدفوعة
-- twinme+ private messenger — #17 بالمدفوعة
-- 5GMHz — #19 بالمدفوعة
-- Tampermonkey — #21 بالمدفوعة
-- Pano Tuner – Chromatic Tuner — #23 بالمدفوعة
-- Streaks — #24 بالمدفوعة
+- Salatuk - صلاتك — #5 بالمدفوعة
+- TypeDraw: Your Notebook — #9 بالمدفوعة
+- Safety Photo+Video Pro — #12 بالمدفوعة
+- Video to Photo Sequence — #14 بالمدفوعة
+- atvTools — #15 بالمدفوعة
+- WorkOutDoors — #16 بالمدفوعة
+- WatchTube for YouTube — #17 بالمدفوعة
+- PadLab - Live Pads — #18 بالمدفوعة
+- Ripple Player — #19 بالمدفوعة
+- Anesthesia Considerations — #20 بالمدفوعة
+- Rarevision VHS: Retro Cam — #21 بالمدفوعة
+- PhET Simulations — #22 بالمدفوعة
+- PhotoPills — #23 بالمدفوعة
+- النفس الزكية برو - PureSelfPro — #24 بالمدفوعة
+- Hayyak Car — #25 بالمدفوعة
