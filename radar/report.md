@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-20
+# رادار الآب ستور — آخر فحص 2026-12-21
 
-- تطبيقات مراقبة: 860
+- تطبيقات مراقبة: 883
 - انحذفت اليوم: 0
-- ترند اليوم: 7
+- ترند اليوم: 14
 
 ## سجل المحذوفة
 
@@ -12,10 +12,17 @@
 
 ## ترند اليوم
 
-- Prepware Remote Pilot UAS — #10 بالمدفوعة
-- Noir - Dark Mode for Safari — #19 بالمدفوعة
-- Tampermonkey — #21 بالمدفوعة
-- Streaks — #22 بالمدفوعة
-- ProCam - Pro Camera — #23 بالمدفوعة
-- Pythonista 3 — #24 بالمدفوعة
-- Assalatu Noor - الصلاة نور — #25 بالمدفوعة
+- تقويم الزعاق — #22 بالمجانية
+- كنبة Kanaba — #3 بالمدفوعة
+- PhotoPills — #11 بالمدفوعة
+- Tortuga Player — #12 بالمدفوعة
+- Machine Party — #13 بالمدفوعة
+- FORScan Lite - for Ford, Mazda — #14 بالمدفوعة
+- twinme+ private messenger — #15 بالمدفوعة
+- Pano Tuner – Chromatic Tuner — #16 بالمدفوعة
+- Jump Desktop (RDP, VNC, Fluid) — #20 بالمدفوعة
+- Prepware Aviation Maintenance — #21 بالمدفوعة
+- CamScanner + | PDF Scanner — #22 بالمدفوعة
+- AeroAltitude — #23 بالمدفوعة
+- Vidi · Media Center — #24 بالمدفوعة
+- Multi Track Song Recorder Pro — #25 بالمدفوعة
