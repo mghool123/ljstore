@@ -57,6 +57,8 @@ def lookup(ids, country):
 
 
 def notify(title, message, tags="iphone", click=None):
+    if not CONFIG.get("notifications", True):  # الإشعارات موقفة من config.json
+        return False
     topic = os.environ.get("NTFY_TOPIC") or CONFIG["ntfy_topic"]
     body = {"topic": topic, "title": title, "message": message}  # الإيموجي موجود بالعنوان
     if click:

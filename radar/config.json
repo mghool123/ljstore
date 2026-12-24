@@ -1,6 +1,7 @@
 {
   "country": "sa",
   "compare_country": "us",
+  "notifications": false,
   "ntfy_topic": "ljstore-radar-3fb2121f27",
   "charts": ["top-free", "top-paid"],
   "chart_size": 100,
