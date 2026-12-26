@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-25
+# رادار الآب ستور — آخر فحص 2026-12-26
 
-- تطبيقات مراقبة: 1015
-- انحذفت اليوم: 4
-- ترند اليوم: 9
+- تطبيقات مراقبة: 1030
+- انحذفت اليوم: 0
+- ترند اليوم: 12
 
 ## سجل المحذوفة
 
@@ -17,12 +17,15 @@
 
 ## ترند اليوم
 
-- Cute CUT Pro - Video Editor — #11 بالمدفوعة
-- Tiny Computers — #12 بالمدفوعة
-- Machine Party — #14 بالمدفوعة
-- Prepware Remote Pilot UAS — #16 بالمدفوعة
-- atvTools — #17 بالمدفوعة
-- PhET Simulations — #18 بالمدفوعة
-- BerryFilm - Korean Style Cam — #19 بالمدفوعة
-- twinme+ private messenger — #20 بالمدفوعة
-- Cloud Baby Monitor — #22 بالمدفوعة
+- جادة الصحراء — #6 بالمدفوعة
+- الخلاوي — #10 بالمدفوعة
+- Badoo Premium — #11 بالمدفوعة
+- المصحف المعلم للشيخ الحصري — #12 بالمدفوعة
+- shift calendar pro — #15 بالمدفوعة
+- CalliPro محترف الخط — #19 بالمدفوعة
+- Mensa Brain Test — #20 بالمدفوعة
+- RFID Wallet EasyTrip AutoSweep — #21 بالمدفوعة
+- iPGMail — #22 بالمدفوعة
+- V2Box Pro - V2ray Client — #23 بالمدفوعة
+- HP Prime Pro — #24 بالمدفوعة
+- EASY Photo Cleaner & Organiser — #25 بالمدفوعة
