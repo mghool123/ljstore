@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-26
+# رادار الآب ستور — آخر فحص 2026-12-27
 
-- تطبيقات مراقبة: 1040
+- تطبيقات مراقبة: 1062
 - انحذفت اليوم: 0
-- ترند اليوم: 4
+- ترند اليوم: 11
 
 ## سجل المحذوفة
 
@@ -17,7 +17,14 @@
 
 ## ترند اليوم
 
-- Noir - Dark Mode for Safari — #10 بالمدفوعة
-- 5GMHz — #12 بالمدفوعة
-- My PlayHome — #15 بالمدفوعة
-- ProCam - Pro Camera — #25 بالمدفوعة
+- النهدي - Nahdi — #21 بالمجانية
+- BA Calc - Financial Calculator — #7 بالمدفوعة
+- Jump Desktop (RDP, VNC, Fluid) — #12 بالمدفوعة
+- YoungPhoto - Aesthetic Camera — #15 بالمدفوعة
+- Salatuk - صلاتك — #18 بالمدفوعة
+- OBD Fusion — #19 بالمدفوعة
+- Assalatu Noor - الصلاة نور — #20 بالمدفوعة
+- Arrow GPS Offline — #21 بالمدفوعة
+- HeartWatch: Heart Rate Tracker — #22 بالمدفوعة
+- Threema. The Secure Messenger — #24 بالمدفوعة
+- ProCamera. Raw+ Manual Camera — #25 بالمدفوعة
