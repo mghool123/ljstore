@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2026-12-27
+# رادار الآب ستور — آخر فحص 2026-12-28
 
-- تطبيقات مراقبة: 1073
+- تطبيقات مراقبة: 1099
 - انحذفت اليوم: 0
-- ترند اليوم: 4
+- ترند اليوم: 8
 
 ## سجل المحذوفة
 
@@ -17,7 +17,11 @@
 
 ## ترند اليوم
 
-- Groundwire: VoIP SIP Softphone — #13 بالمدفوعة
-- atvTools — #15 بالمدفوعة
-- Prepware Aviation Maintenance — #16 بالمدفوعة
-- Cute CUT Pro - Video Editor — #25 بالمدفوعة
+- TestFlight — #1 بالمجانية
+- alrajhi bank — #10 بالمجانية
+- MilGPS — #10 بالمدفوعة
+- Pocket Mac Lab — #19 بالمدفوعة
+- النفس الزكية برو - PureSelfPro — #22 بالمدفوعة
+- Home Design 2D/3D: Floor Plan — #23 بالمدفوعة
+- Color Quran Tafsil Al Maudu'i — #24 بالمدفوعة
+- Badoo Premium — #25 بالمدفوعة
