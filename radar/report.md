@@ -1,11 +1,12 @@
-# رادار الآب ستور — آخر فحص 2026-12-29
+# رادار الآب ستور — آخر فحص 2026-12-30
 
-- تطبيقات مراقبة: 1125
-- انحذفت اليوم: 0
-- ترند اليوم: 5
+- تطبيقات مراقبة: 1140
+- انحذفت اليوم: 1
+- ترند اليوم: 3
 
 ## سجل المحذوفة
 
+- 2026-12-30 — FlickReels - AI Story & Drama (السعودي بس (موجود بالأمريكي))
 - 2026-12-25 — DramaWave - Dramas & Reels (السعودي بس (موجود بالأمريكي))
 - 2026-12-25 — WristTube+ Player for YouTube (من كل المتاجر)
 - 2026-12-25 — VAR Player - Unlock your world (من كل المتاجر)
@@ -17,8 +18,6 @@
 
 ## ترند اليوم
 
-- Growth: NIEPD — #21 بالمجانية
-- TypeDraw: Your Notebook — #11 بالمدفوعة
-- Koi Pond - Koi in Your Palm — #14 بالمدفوعة
-- Rarevision VHS: Retro Cam — #22 بالمدفوعة
-- Alook Browser - 8x Speed — #23 بالمدفوعة
+- Jump Desktop (RDP, VNC, Fluid) — #14 بالمدفوعة
+- Threema. The Secure Messenger — #17 بالمدفوعة
+- Tortuga Player — #19 بالمدفوعة
