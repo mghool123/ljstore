@@ -1,11 +1,12 @@
-# رادار الآب ستور — آخر فحص 2026-12-30
+# رادار الآب ستور — آخر فحص 2026-12-31
 
-- تطبيقات مراقبة: 1156
-- انحذفت اليوم: 0
-- ترند اليوم: 5
+- تطبيقات مراقبة: 1167
+- انحذفت اليوم: 1
+- ترند اليوم: 3
 
 ## سجل المحذوفة
 
+- 2026-12-31 — WHAALE Multiroom Player (من كل المتاجر)
 - 2026-12-30 — FlickReels - AI Story & Drama (السعودي بس (موجود بالأمريكي))
 - 2026-12-25 — DramaWave - Dramas & Reels (السعودي بس (موجود بالأمريكي))
 - 2026-12-25 — WristTube+ Player for YouTube (من كل المتاجر)
@@ -18,8 +19,6 @@
 
 ## ترند اليوم
 
-- EM Triage — #14 بالمدفوعة
-- shift calendar pro — #21 بالمدفوعة
-- iPray: Adhan · Prayer · Qibla — #22 بالمدفوعة
-- Pedi STAT — #24 بالمدفوعة
-- IPTV Smart Pro - 4K Live TV — #25 بالمدفوعة
+- Mobily Pay — #13 بالمجانية
+- Winter OPS All Fluids 26/27 — #11 بالمدفوعة
+- Cashtra - Budget Tracker — #21 بالمدفوعة
