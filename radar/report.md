@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2026-12-31
 
-- تطبيقات مراقبة: 1167
-- انحذفت اليوم: 1
-- ترند اليوم: 3
+- تطبيقات مراقبة: 1186
+- انحذفت اليوم: 0
+- ترند اليوم: 8
 
 ## سجل المحذوفة
 
@@ -19,6 +19,11 @@
 
 ## ترند اليوم
 
-- Mobily Pay — #13 بالمجانية
-- Winter OPS All Fluids 26/27 — #11 بالمدفوعة
-- Cashtra - Budget Tracker — #21 بالمدفوعة
+- Astra AI: Study & Exam Prep — #19 بالمجانية
+- Rx Dose Calc — #9 بالمدفوعة
+- Tactly: AI Reply Keyboard — #13 بالمدفوعة
+- Hayyak Car — #14 بالمدفوعة
+- Vidi · Media Center — #17 بالمدفوعة
+- تحدي التعافي من الإدمان — #18 بالمدفوعة
+- International One Night — #22 بالمدفوعة
+- Every Last Grain Multiplayer — #25 بالمدفوعة
