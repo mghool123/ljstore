@@ -1,11 +1,12 @@
-# رادار الآب ستور — آخر فحص 2026-12-31
+# رادار الآب ستور — آخر فحص 2027-01-01
 
-- تطبيقات مراقبة: 1186
-- انحذفت اليوم: 0
-- ترند اليوم: 8
+- تطبيقات مراقبة: 1196
+- انحذفت اليوم: 1
+- ترند اليوم: 1
 
 ## سجل المحذوفة
 
+- 2027-01-01 — Google Search for Watch (من كل المتاجر)
 - 2026-12-31 — WHAALE Multiroom Player (من كل المتاجر)
 - 2026-12-30 — FlickReels - AI Story & Drama (السعودي بس (موجود بالأمريكي))
 - 2026-12-25 — DramaWave - Dramas & Reels (السعودي بس (موجود بالأمريكي))
@@ -19,11 +20,4 @@
 
 ## ترند اليوم
 
-- Astra AI: Study & Exam Prep — #19 بالمجانية
-- Rx Dose Calc — #9 بالمدفوعة
-- Tactly: AI Reply Keyboard — #13 بالمدفوعة
-- Hayyak Car — #14 بالمدفوعة
-- Vidi · Media Center — #17 بالمدفوعة
-- تحدي التعافي من الإدمان — #18 بالمدفوعة
-- International One Night — #22 بالمدفوعة
-- Every Last Grain Multiplayer — #25 بالمدفوعة
+- Fongo World Edition — #19 بالمدفوعة
