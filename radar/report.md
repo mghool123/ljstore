@@ -1,8 +1,8 @@
 # رادار الآب ستور — آخر فحص 2027-01-01
 
-- تطبيقات مراقبة: 1196
-- انحذفت اليوم: 1
-- ترند اليوم: 1
+- تطبيقات مراقبة: 1217
+- انحذفت اليوم: 0
+- ترند اليوم: 13
 
 ## سجل المحذوفة
 
@@ -20,4 +20,16 @@
 
 ## ترند اليوم
 
-- Fongo World Edition — #19 بالمدفوعة
+- مستقبلهم — #12 بالمجانية
+- Bupa بوبا — #14 بالمجانية
+- GoodShort - Short Dramas Hub — #22 بالمجانية
+- Jahez - جاهز — #24 بالمجانية
+- Private LLM - Offline AI Chat — #10 بالمدفوعة
+- atvTools — #11 بالمدفوعة
+- الخلاوي — #16 بالمدفوعة
+- PhET Simulations — #18 بالمدفوعة
+- ProCam - Pro Camera — #19 بالمدفوعة
+- Straighten It — #21 بالمدفوعة
+- Pocoyo Stickers Día de Muertos — #22 بالمدفوعة
+- Alpin Quest PRO – Outdoor GPS — #24 بالمدفوعة
+- Noir - Dark Mode for Safari — #25 بالمدفوعة
