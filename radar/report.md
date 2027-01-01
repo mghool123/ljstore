@@ -1,8 +1,8 @@
-# رادار الآب ستور — آخر فحص 2027-01-01
+# رادار الآب ستور — آخر فحص 2027-01-02
 
-- تطبيقات مراقبة: 1217
+- تطبيقات مراقبة: 1230
 - انحذفت اليوم: 0
-- ترند اليوم: 13
+- ترند اليوم: 6
 
 ## سجل المحذوفة
 
@@ -20,16 +20,9 @@
 
 ## ترند اليوم
 
-- مستقبلهم — #12 بالمجانية
-- Bupa بوبا — #14 بالمجانية
-- GoodShort - Short Dramas Hub — #22 بالمجانية
-- Jahez - جاهز — #24 بالمجانية
-- Private LLM - Offline AI Chat — #10 بالمدفوعة
-- atvTools — #11 بالمدفوعة
-- الخلاوي — #16 بالمدفوعة
-- PhET Simulations — #18 بالمدفوعة
-- ProCam - Pro Camera — #19 بالمدفوعة
-- Straighten It — #21 بالمدفوعة
-- Pocoyo Stickers Día de Muertos — #22 بالمدفوعة
-- Alpin Quest PRO – Outdoor GPS — #24 بالمدفوعة
-- Noir - Dark Mode for Safari — #25 بالمدفوعة
+- thmanyah — #1 بالمجانية
+- PawCat小猫键盘 - 萌宠输入法 — #7 بالمدفوعة
+- MilGPS — #14 بالمدفوعة
+- MD on Call — #23 بالمدفوعة
+- Vidi · Media Center — #24 بالمدفوعة
+- Rarevision VHS: Retro Cam — #25 بالمدفوعة
