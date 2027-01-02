@@ -1,11 +1,12 @@
 # رادار الآب ستور — آخر فحص 2027-01-02
 
-- تطبيقات مراقبة: 1230
-- انحذفت اليوم: 0
-- ترند اليوم: 6
+- تطبيقات مراقبة: 1248
+- انحذفت اليوم: 1
+- ترند اليوم: 5
 
 ## سجل المحذوفة
 
+- 2027-01-02 — World Tides 2026 (من كل المتاجر)
 - 2027-01-01 — Google Search for Watch (من كل المتاجر)
 - 2026-12-31 — WHAALE Multiroom Player (من كل المتاجر)
 - 2026-12-30 — FlickReels - AI Story & Drama (السعودي بس (موجود بالأمريكي))
@@ -20,9 +21,8 @@
 
 ## ترند اليوم
 
-- thmanyah — #1 بالمجانية
-- PawCat小猫键盘 - 萌宠输入法 — #7 بالمدفوعة
-- MilGPS — #14 بالمدفوعة
-- MD on Call — #23 بالمدفوعة
-- Vidi · Media Center — #24 بالمدفوعة
-- Rarevision VHS: Retro Cam — #25 بالمدفوعة
+- YoungPhoto - Aesthetic Camera — #13 بالمدفوعة
+- IPTV ATLAS: Player & Guide — #14 بالمدفوعة
+- Streaks — #16 بالمدفوعة
+- Pocket Mac Lab — #19 بالمدفوعة
+- Video Editor - Video Maker，Cut — #24 بالمدفوعة
